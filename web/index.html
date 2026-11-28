@@ -323,7 +323,8 @@ async function openDetail(entry) {
       return;
     }
     document.getElementById('nomsg').style.display = 'none';
-    const texUrl = p => p.startsWith('..') ? p : '../' + p;
+    // atlases are served as downscaled WebP from web/atlas/ (works locally & on Pages)
+    const texUrl = p => 'atlas/' + p.split('/').pop().replace(/\.png$/i, '.webp');
     unitTex = await new Promise((res, rej) => texLoader.load(
       texUrl(unit.tex[0]), res, undefined, rej));
     unitTex.colorSpace = THREE.SRGBColorSpace;
