@@ -1,0 +1,2438 @@
+{
+ "Ability Get Thread Anim": {
+  "zh": "获得丝线特效",
+  "en": "Ability Get Thread",
+  "cat": "其他",
+  "src": "Assets/Animations/Effects/Ability Get Thread Anim.prefab"
+ },
+ "Abyss Bounce Pod Anim": {
+  "zh": "深渊弹跳荚",
+  "en": "Abyss Bounce Pod",
+  "cat": "其他",
+  "src": "Assets/Animations/Hornet/Abyss Bounce Pod Anim.prefab"
+ },
+ "Abyss Crawler Anim": {
+  "zh": "阴影爬虫",
+  "en": "Shadow Creeper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Abyss Crawler Anim.prefab"
+ },
+ "Abyss Crawler Large Anim": {
+  "zh": "阴影冲锋者",
+  "en": "Shadow Charger",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Abyss Crawler Large Anim.prefab"
+ },
+ "Abyss Grab Tendril Anim": {
+  "zh": "虚空卷须",
+  "en": "Void Tendrils",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Abyss Grab Tendril Anim.prefab"
+ },
+ "Abyss Mass Anim": {
+  "zh": "蒙召救主",
+  "en": "Summoned Saviour",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Abyss Mass Anim.prefab"
+ },
+ "Abyss Tendrils Anim": {
+  "zh": "虚空卷须",
+  "en": "Void Tendrils",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Abyss Tendrils Anim.prefab"
+ },
+ "Alarm Bell Anim": {
+  "zh": "警钟",
+  "en": "Alarm Bell",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Alarm Bell Anim.prefab"
+ },
+ "Ant Chest Anim": {
+  "zh": "蚂蚁宝箱",
+  "en": "Ant Chest",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Ant Chest Anim.prefab"
+ },
+ "Ant Merchant Anim": {
+  "zh": "斯卡尔",
+  "en": "Ant Merchant",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Ant Merchant Anim.prefab"
+ },
+ "Ant Trap Anim": {
+  "zh": "蚁群陷阱",
+  "en": "Ant Trap",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Ant Trap Anim.prefab"
+ },
+ "Arborium Keeper Anim": {
+  "zh": "忆廊使徒",
+  "en": "Memoria",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Arborium Keeper Anim.prefab"
+ },
+ "Architect Anim": {
+  "zh": "建筑师",
+  "en": "Architect",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Architect Anim.prefab"
+ },
+ "Area Titles Anim": {
+  "zh": "区域标题",
+  "en": "Area Titles",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/Area Titles Anim.prefab"
+ },
+ "Aspid Collector Anim": {
+  "zh": "阿克尼",
+  "en": "Aknid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Aspid Collector Anim.prefab"
+ },
+ "Aspid Hatchling Anim": {
+  "zh": "阿克尼幼体",
+  "en": "Aspid Hatchling",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Aspid Hatchling Anim.prefab"
+ },
+ "Aspid Hopper Anim": {
+  "zh": "阿克尼跳虻",
+  "en": "Aspid Hopper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Aspid Hopper Anim.prefab"
+ },
+ "Aspid Sac Anim": {
+  "zh": "阿斯皮囊",
+  "en": "Aspid Sac",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Aspid Sac Anim.prefab"
+ },
+ "Bagpipers Anim": {
+  "zh": "风笛手",
+  "en": "Bagpipers",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bagpipers Anim.prefab"
+ },
+ "Ballow Diving Bell Anim": {
+  "zh": "巴洛",
+  "en": "Ballow Diving Bell",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Ballow Diving Bell Anim.prefab"
+ },
+ "Battle Gate Slab Anim": {
+  "zh": "战斗闸门",
+  "en": "Battle Gate Slab",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Battle Gate Slab Anim.prefab"
+ },
+ "Bell Beast Child Anim": {
+  "zh": "幼年钟道兽",
+  "en": "Bell Beast Child",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bell Beast Child Anim.prefab"
+ },
+ "Bell Fly Anim": {
+  "zh": "有翼绒甲虫",
+  "en": "Winged Furm",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bell Fly Anim.prefab"
+ },
+ "Bell Gate Anim": {
+  "zh": "钟门",
+  "en": "Bell Gate",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Bell Gate Anim.prefab"
+ },
+ "Bell Goomba Anim": {
+  "zh": "绒甲虫",
+  "en": "Furm",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bell Goomba Anim.prefab"
+ },
+ "Bell Goomba Silver Anim": {
+  "zh": "绒甲虫",
+  "en": "Furm",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bell Goomba Silver Anim.prefab"
+ },
+ "Bell Hermit Anim": {
+  "zh": "钟之隐者",
+  "en": "Bell Hermit",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bell Hermit Anim.prefab"
+ },
+ "Bell Wall Anim": {
+  "zh": "钟墙",
+  "en": "Bell Wall",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Bell Wall Anim.prefab"
+ },
+ "Belltown Greeter Act3 Anim": {
+  "zh": "帕沃",
+  "en": "Belltown Greeter Act3",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Belltown Greeter Act3 Anim.prefab"
+ },
+ "Belltown Greeter Anim": {
+  "zh": "帕沃",
+  "en": "Belltown Greeter",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Belltown Greeter Anim.prefab"
+ },
+ "Belltown House Anim": {
+  "zh": "钟镇小屋",
+  "en": "Belltown House",
+  "cat": "其他",
+  "src": "Assets/Animations/Belltown House Anim.prefab"
+ },
+ "Belltown Shop Anim": {
+  "zh": "芙蕾",
+  "en": "Belltown Shop",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Belltown Shop Anim.prefab"
+ },
+ "Bellway Pilgrim Anim": {
+  "zh": "钟道朝圣者",
+  "en": "Bellway Pilgrim",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Bellway Pilgrim Anim.prefab"
+ },
+ "Blade Spider Anim": {
+  "zh": "纺络蛛",
+  "en": "Pharlid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Blade Spider Anim.prefab"
+ },
+ "Blade Spider Hang Anim": {
+  "zh": "纺络跳蛛",
+  "en": "Pharlid Diver",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Blade Spider Hang Anim.prefab"
+ },
+ "Bloat Roach Anim": {
+  "zh": "浮肿蟑螂",
+  "en": "Bloatroach",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bloat Roach Anim.prefab"
+ },
+ "Bloom Puncher Anim": {
+  "zh": "假面丽花",
+  "en": "Gahlia",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bloom Puncher Anim.prefab"
+ },
+ "Bloom Shooter Anim": {
+  "zh": "爆粉葵",
+  "en": "Pollenica",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bloom Shooter Anim.prefab"
+ },
+ "Blue Assistant Anim": {
+  "zh": "生质异化的赞戈",
+  "en": "Plasmified Zango",
+  "cat": "其他",
+  "src": "Assets/Animations/Blue Assistant Anim.prefab"
+ },
+ "Blue Scientist Anim": {
+  "zh": "奇洛托",
+  "en": "Blue Scientist",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Blue Scientist Anim.prefab"
+ },
+ "Blue Scientist Sit Anim": {
+  "zh": "奇洛托",
+  "en": "Blue Scientist Sit",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Blue Scientist Sit Anim.prefab"
+ },
+ "Bone Beast Anim": {
+  "zh": "钟道兽",
+  "en": "Bell Beast",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Bone Beast Anim.prefab"
+ },
+ "Bone Beast NPC Anim": {
+  "zh": "钟道兽",
+  "en": "Bell Beast",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bone Beast NPC Anim.prefab"
+ },
+ "Bone Chest Anim": {
+  "zh": "钟道兽",
+  "en": "Bell Beast",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Bone Chest Anim.prefab"
+ },
+ "Bone Chest Moss Anim": {
+  "zh": "骸骨苔藓箱",
+  "en": "Bone Chest Moss",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Bone Chest Moss Anim.prefab"
+ },
+ "Bone Circler Anim": {
+  "zh": "刃尾蜂",
+  "en": "Caranid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Circler Anim.prefab"
+ },
+ "Bone Circler Vicous Anim": {
+  "zh": "狂躁刃尾蜂",
+  "en": "Vicious Caranid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Circler Vicous Anim.prefab"
+ },
+ "Bone Crawler Anim": {
+  "zh": "刺铠虫",
+  "en": "Kilik",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Crawler Anim.prefab"
+ },
+ "Bone Flyer Anim": {
+  "zh": "兽蝇",
+  "en": "Beastfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Flyer Anim.prefab"
+ },
+ "Bone Flyer Giant Anim": {
+  "zh": "残暴的兽蝇",
+  "en": "Savage Beastfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Flyer Giant Anim.prefab"
+ },
+ "Bone Goomba Anim": {
+  "zh": "颅潜虫",
+  "en": "Skull Scuttler",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Goomba Anim.prefab"
+ },
+ "Bone Goomba Bounce Fly Anim": {
+  "zh": "颅翼虫",
+  "en": "Skullwing",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Goomba Bounce Fly Anim.prefab"
+ },
+ "Bone Goomba Large Anim": {
+  "zh": "颅蛮虫",
+  "en": "Skull Brute",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Goomba Large Anim.prefab"
+ },
+ "Bone Hopper Anim": {
+  "zh": "硬骨跳跃者",
+  "en": "Hardbone Hopper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hopper Anim.prefab"
+ },
+ "Bone Hopper Giant Anim": {
+  "zh": "硬骨长者",
+  "en": "Hardbone Elder",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hopper Giant Anim.prefab"
+ },
+ "Bone Hunter Anim": {
+  "zh": "斯卡尔追猎者",
+  "en": "Skarr Stalker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Anim.prefab"
+ },
+ "Bone Hunter Buzzer Anim": {
+  "zh": "斯卡尔飞蚁",
+  "en": "Skarrwing",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Buzzer Anim.prefab"
+ },
+ "Bone Hunter Chief Anim": {
+  "zh": "最终之爪",
+  "en": "Last Claw",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Chief Anim.prefab"
+ },
+ "Bone Hunter Child Anim": {
+  "zh": "斯卡尔斥候",
+  "en": "Skarr Scout",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Child Anim.prefab"
+ },
+ "Bone Hunter Fly Anim": {
+  "zh": "斯卡尔长矛手",
+  "en": "Spear Skarr",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Fly Anim.prefab"
+ },
+ "Bone Hunter Throw Anim": {
+  "zh": "斯卡尔守卫",
+  "en": "Skarrgard",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Throw Anim.prefab"
+ },
+ "Bone Hunter Tiny Anim": {
+  "zh": "斯卡尔工蚁",
+  "en": "Skarrlid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Tiny Anim.prefab"
+ },
+ "Bone Hunter Trapper Anim": {
+  "zh": "被放逐的格尔",
+  "en": "Gurr the Outcast",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Trapper Anim.prefab"
+ },
+ "Bone Hunter Trapper Barb Anim": {
+  "zh": "被放逐的格尔",
+  "en": "Gurr the Outcast",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Hunter Trapper Barb Anim.prefab"
+ },
+ "Bone Lever Anim": {
+  "zh": "兽蝇",
+  "en": "Beastfly",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Bone Lever Anim.prefab"
+ },
+ "Bone Roller Anim": {
+  "zh": "卷球幼兽",
+  "en": "Mawling",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Roller Anim.prefab"
+ },
+ "Bone Spitter Anim": {
+  "zh": "焦油螨",
+  "en": "Tarmite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Spitter Anim.prefab"
+ },
+ "Bone Thumper Anim": {
+  "zh": "髓渊兽",
+  "en": "Marrowmaw",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Thumper Anim.prefab"
+ },
+ "Bone Worm Anim": {
+  "zh": "戈鲁姆",
+  "en": "Grom",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Worm Anim.prefab"
+ },
+ "Bone Worm BlueBlood Anim": {
+  "zh": "生质幼虫",
+  "en": "Plasmid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Bone Worm BlueBlood Anim.prefab"
+ },
+ "Bone Worm BlueTurret Anim": {
+  "zh": "生质蠕虫",
+  "en": "Plasmidas",
+  "cat": "其他",
+  "src": "Assets/Animations/Bone Worm BlueTurret Anim.prefab"
+ },
+ "Bonechurch Shopkeep Anim": {
+  "zh": "教堂商店店主",
+  "en": "Bonechurch Shopkeep",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Bonechurch Shopkeep Anim.prefab"
+ },
+ "Bonetown BG Pilgrims Anim": {
+  "zh": "背景朝圣者",
+  "en": "Bonetown BG Pilgrims",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Bonetown BG Pilgrims Anim.prefab"
+ },
+ "Bonetown Resident Anim": {
+  "zh": "骸底镇居民",
+  "en": "Bonetown Resident",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Bonetown Resident Anim.prefab"
+ },
+ "Bounce Bell Anim New": {
+  "zh": "弹跳铃",
+  "en": "Bounce Bell Anim New",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Interactive/Bounce Bell Anim New.prefab"
+ },
+ "Caravan Lech Anim": {
+  "zh": "克拉特",
+  "en": "Caravan Lech",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Lech Anim.prefab"
+ },
+ "Caravan Steed Anim": {
+  "zh": "旅团坐骑",
+  "en": "Caravan Steed",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Steed Anim.prefab"
+ },
+ "Caravan Troupe Flea Anim": {
+  "zh": "旅团跳蚤",
+  "en": "Caravan Troupe Flea",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Troupe Flea Anim.prefab"
+ },
+ "Caravan Troupe Hunter Anim": {
+  "zh": "沃葛",
+  "en": "Caravan Troupe Hunter",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Troupe Hunter Anim.prefab"
+ },
+ "Caravan Troupe Leader Anim": {
+  "zh": "穆什卡",
+  "en": "Caravan Troupe Leader",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Troupe Leader Anim.prefab"
+ },
+ "Caravan Troupe Member Anim": {
+  "zh": "格里什琴",
+  "en": "Caravan Troupe Member",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Caravan Troupe Member Anim.prefab"
+ },
+ "Centipede Trap Anim v2": {
+  "zh": "加尔皮德",
+  "en": "Garpid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Centipede Trap Anim v2.prefab"
+ },
+ "Charm Effect Anim": {
+  "zh": "护符特效",
+  "en": "Charm Effect",
+  "cat": "其他",
+  "src": "Assets/Animations/Charm Effect Anim.prefab"
+ },
+ "Chest Anim": {
+  "zh": "宝箱",
+  "en": "Chest",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Chest Anim.prefab"
+ },
+ "Churchkeeper Anim": {
+  "zh": "教堂侍女",
+  "en": "Churchkeeper",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Churchkeeper Anim.prefab"
+ },
+ "Citadel Bat Anim": {
+  "zh": "帷虫",
+  "en": "Drapefly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Citadel Bat Anim.prefab"
+ },
+ "Citadel Bat Large Anim": {
+  "zh": "帷虫之主",
+  "en": "Drapelord",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Citadel Bat Large Anim.prefab"
+ },
+ "City Merchant Anim": {
+  "zh": "朱比拉娜",
+  "en": "City Merchant",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/City Merchant Anim.prefab"
+ },
+ "City Shard Chest Anim": {
+  "zh": "城市碎片宝箱",
+  "en": "City Shard Chest",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/City Shard Chest Anim.prefab"
+ },
+ "Clockwork Dancers Anim": {
+  "zh": "机枢舞者",
+  "en": "Cogwork Dancers",
+  "cat": "其他",
+  "src": "Assets/Animations/Clockwork Dancers Anim.prefab"
+ },
+ "Clover Dancers Anim": {
+  "zh": "三叶草舞者",
+  "en": "Clover Dancers",
+  "cat": "Boss",
+  "src": "Assets/Animations/Bosses/Clover Dancers Anim.prefab"
+ },
+ "Cloverstag Anim": {
+  "zh": "苜鹿",
+  "en": "Cloverstag",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Cloverstag Anim.prefab"
+ },
+ "Cloverstag White Anim": {
+  "zh": "苍白苜鹿",
+  "en": "Palestag",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Cloverstag White Anim.prefab"
+ },
+ "Coin Rocks": {
+  "zh": "吉欧矿石",
+  "en": "Coin Rocks",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Breakable/Coin Rocks.prefab"
+ },
+ "Compass Icon Anim": {
+  "zh": "指南针图标",
+  "en": "Compass Icon",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/Compass Icon Anim.prefab"
+ },
+ "Conductor Anim": {
+  "zh": "失缚怨魂",
+  "en": "The Unravelled",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Conductor Anim.prefab"
+ },
+ "Coral Big Jellyfish Anim": {
+  "zh": "尤玛玛",
+  "en": "Yumama",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Big Jellyfish Anim.prefab"
+ },
+ "Coral Brawler Anim": {
+  "zh": "卡拉卡格",
+  "en": "Karak Gor",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Brawler Anim.prefab"
+ },
+ "Coral Bubble Brute Anim": {
+  "zh": "珊瑚卡拉卡",
+  "en": "Corrcrust Karaka",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Bubble Brute Anim.prefab"
+ },
+ "Coral Conch Driller Anim": {
+  "zh": "螺蝇",
+  "en": "Conchfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Conch Driller Anim.prefab"
+ },
+ "Coral Conch Driller Giant Anim": {
+  "zh": "巨型螺蝇",
+  "en": "Great Conchfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Conch Driller Giant Anim.prefab"
+ },
+ "Coral Conch Shooter Anim": {
+  "zh": "掷面虫",
+  "en": "Driznit",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Conch Shooter Anim.prefab"
+ },
+ "Coral Conch Shooter Heavy Anim": {
+  "zh": "重甲掷面虫",
+  "en": "Driznarga",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Conch Shooter Heavy Anim.prefab"
+ },
+ "Coral Conch Stabber Anim": {
+  "zh": "刺螺虫",
+  "en": "Pokenabbin",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Conch Stabber Anim.prefab"
+ },
+ "Coral Crust Wall Anim": {
+  "zh": "珊瑚壳墙",
+  "en": "Coral Crust Wall",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Coral Crust Wall Anim.prefab"
+ },
+ "Coral Flyer Anim": {
+  "zh": "卡卡利",
+  "en": "Kakri",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Flyer Anim.prefab"
+ },
+ "Coral Flyer Throw Anim": {
+  "zh": "雅戈",
+  "en": "Yago",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Flyer Throw Anim.prefab"
+ },
+ "Coral Goomba Anim": {
+  "zh": "珊瑚壳虫",
+  "en": "Crustcrawler",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Goomba Anim.prefab"
+ },
+ "Coral Goomba Large Anim": {
+  "zh": "珊瑚巨怪",
+  "en": "Crustcrag",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Goomba Large Anim.prefab"
+ },
+ "Coral Hunter Anim": {
+  "zh": "阿利塔",
+  "en": "Alita",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Hunter Anim.prefab"
+ },
+ "Coral Judge Anim": {
+  "zh": "裁决者",
+  "en": "Judge",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Judge Anim.prefab"
+ },
+ "Coral King Anim": {
+  "zh": "壳王 卡汗",
+  "en": "Crust King Khann",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Coral King Anim.prefab"
+ },
+ "Coral Spike Goomba Anim": {
+  "zh": "珊瑚绒甲虫",
+  "en": "Coral Furm",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Spike Goomba Anim.prefab"
+ },
+ "Coral Swimmers Anim": {
+  "zh": "尤玛",
+  "en": "Yuma",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Swimmers Anim.prefab"
+ },
+ "Coral Tendril Anim": {
+  "zh": "珊瑚触须",
+  "en": "Coral Tendril",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Tendril Anim.prefab"
+ },
+ "Coral Warrior Anim": {
+  "zh": "卡拉卡",
+  "en": "Karaka",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Warrior Anim.prefab"
+ },
+ "Coral Warrior Grey Anim": {
+  "zh": "边陲守望者",
+  "en": "Watcher at the Edge",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Coral Warrior Grey Anim.prefab"
+ },
+ "Courier Short Anim": {
+  "zh": "蒂普",
+  "en": "Courier Short",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Courier Short Anim.prefab"
+ },
+ "Courier Tall Anim": {
+  "zh": "皮尔",
+  "en": "Courier Tall",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Courier Tall Anim.prefab"
+ },
+ "Couriers Packless Anim": {
+  "zh": "信使",
+  "en": "Couriers Packless",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Couriers Packless Anim.prefab"
+ },
+ "Cradle Challenge Pea Anim": {
+  "zh": "摇篮试炼珠",
+  "en": "Cradle Challenge Pea",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Cradle Challenge Pea Anim.prefab"
+ },
+ "Crawfather Anim": {
+  "zh": "鸦虫教父",
+  "en": "Crawfather",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crawfather Anim.prefab"
+ },
+ "Crest Get Anim": {
+  "zh": "获得纹章",
+  "en": "Crest Get",
+  "cat": "其他",
+  "src": "Assets/Animations/Cutscene/Crest Get Anim.prefab"
+ },
+ "Crest_Shrine_Tube_Break_Anim": {
+  "zh": "纹章神龛破裂",
+  "en": "Crest_Shrine_Tube_Break_",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Crest_Shrine_Tube_Break_Anim.prefab"
+ },
+ "Crow Anim": {
+  "zh": "鸦虫",
+  "en": "Craw",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crow Anim.prefab"
+ },
+ "Crowman Anim": {
+  "zh": "高鸦虫",
+  "en": "Tallcraw",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crowman Anim.prefab"
+ },
+ "Crowman Dagger Anim": {
+  "zh": "矮鸦虫",
+  "en": "Squatcraw",
+  "cat": "其他",
+  "src": "Assets/Animations/Crowman Dagger Anim.prefab"
+ },
+ "Crowman Dagger Juror Anim": {
+  "zh": "矮鸦虫陪审员",
+  "en": "Squatcraw Juror",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crowman Dagger Juror Anim.prefab"
+ },
+ "Crowman Juror Anim": {
+  "zh": "高鸦虫陪审员",
+  "en": "Tallcraw Juror",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crowman Juror Anim.prefab"
+ },
+ "Crowman Juror Tiny Anim": {
+  "zh": "鸦虫陪审员",
+  "en": "Craw Juror",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crowman Juror Tiny Anim.prefab"
+ },
+ "Crypt Worm Anim": {
+  "zh": "戈鲁姆幼虫",
+  "en": "Gromling",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crypt Worm Anim.prefab"
+ },
+ "Crystal Drifter Anim": {
+  "zh": "冰晶虫",
+  "en": "Mnemonid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crystal Drifter Anim.prefab"
+ },
+ "Crystal Drifter Giant Anim": {
+  "zh": "巨型冰晶虫",
+  "en": "Mnemonord",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Crystal Drifter Giant Anim.prefab"
+ },
+ "Dice Game Anim": {
+  "zh": "兰布尔",
+  "en": "Dice Game",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Dice Game Anim.prefab"
+ },
+ "Dock Bomber Anim": {
+  "zh": "燧焰飞工",
+  "en": "Flintflame Flyer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dock Bomber Anim.prefab"
+ },
+ "Dock Charger Anim": {
+  "zh": "深潜者",
+  "en": "Deep Diver",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dock Charger Anim.prefab"
+ },
+ "Dock Flyer Anim": {
+  "zh": "燧石飞工",
+  "en": "Flintstone Flyer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dock Flyer Anim.prefab"
+ },
+ "Dock Guard Anim": {
+  "zh": "监工兄弟 西格尼斯 & 格隆",
+  "en": "Forebrothers Signis & Gron",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Dock Guard Anim.prefab"
+ },
+ "Dock Guard Thrower": {
+  "zh": "监工兄弟 西格尼斯 & 格隆",
+  "en": "Forebrothers Signis & Gron",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Dock Guard Thrower.prefab"
+ },
+ "Dock Worker Anim": {
+  "zh": "炼岩工",
+  "en": "Smelt Shoveller",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dock Worker Anim.prefab"
+ },
+ "Doctor Fly Anim": {
+  "zh": "雅纳碧",
+  "en": "Doctor Fly",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Doctor Fly Anim.prefab"
+ },
+ "Dragonfly Large Anim": {
+  "zh": "潘德拉戈",
+  "en": "Pendragor",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dragonfly Large Anim.prefab"
+ },
+ "Dust Traders Anim": {
+  "zh": "尘商 克鲁尔 & 班金",
+  "en": "Dust Traders",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Dust Traders Anim.prefab"
+ },
+ "Dust Traps Anim": {
+  "zh": "尘埃陷阱",
+  "en": "Dust Traps",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Dust Traps Anim.prefab"
+ },
+ "Dustroach Anim": {
+  "zh": "淤秽蟑螂",
+  "en": "Muckroach",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dustroach Anim.prefab"
+ },
+ "Dustroach Pollywog Anim": {
+  "zh": "沼蛆",
+  "en": "Slubberlug",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Dustroach Pollywog Anim.prefab"
+ },
+ "Enclave Caretaker Anim": {
+  "zh": "看守者",
+  "en": "Enclave Caretaker",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Enclave/Enclave Caretaker Anim.prefab"
+ },
+ "Enclave Pilgrim Horned Anim": {
+  "zh": "长角朝圣者",
+  "en": "Enclave Pilgrim Horned",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrim Horned Anim.prefab"
+ },
+ "Enclave Pilgrim Small Anim": {
+  "zh": "小朝圣者",
+  "en": "Enclave Pilgrim Small",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrim Small Anim.prefab"
+ },
+ "Enclave Pilgrims Simple Anim": {
+  "zh": "朝圣者们",
+  "en": "Enclave Pilgrims Simple",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrims Simple Anim.prefab"
+ },
+ "Farmer Catcher Anim": {
+  "zh": "灵丝筛工",
+  "en": "Dreg Catcher",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Farmer Catcher Anim.prefab"
+ },
+ "Farmer Centipede Anim": {
+  "zh": "残丝耙工",
+  "en": "Thread Raker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Farmer Centipede Anim.prefab"
+ },
+ "Farmer Scissors Anim": {
+  "zh": "裁丝疯匠",
+  "en": "Silk Snipper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Farmer Scissors Anim.prefab"
+ },
+ "Farmer Wisp Anim": {
+  "zh": "焚身信徒",
+  "en": "Burning Bug",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Farmer Wisp Anim.prefab"
+ },
+ "Fields Flock Flyer Short Anim": {
+  "zh": "惊叫虫",
+  "en": "Brushflit",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Fields Flock Flyer Short Anim.prefab"
+ },
+ "Fields Flock Flyer Tall Anim": {
+  "zh": "惊叫虫",
+  "en": "Brushflit",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Fields Flock Flyer Tall Anim.prefab"
+ },
+ "Fields Flyer Anim": {
+  "zh": "拟草蛾",
+  "en": "Flapping Fertid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Fields Flyer Anim.prefab"
+ },
+ "Fields Goomba Anim": {
+  "zh": "拟草虫",
+  "en": "Fertid",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Fields Goomba Anim.prefab"
+ },
+ "First Weaver Anim": {
+  "zh": "原初罪者",
+  "en": "First Sinner",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/First Weaver Anim.prefab"
+ },
+ "Fixer Pilgrim Anim": {
+  "zh": "弗利克",
+  "en": "Fixer Pilgrim",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Bonetown/Fixer Pilgrim Anim.prefab"
+ },
+ "Flea Games Anim": {
+  "zh": "跳蚤游戏",
+  "en": "Flea Games",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Flea Games Anim.prefab"
+ },
+ "Flower Boss Anim": {
+  "zh": "尼莱斯",
+  "en": "Flower Boss",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Flower Boss Anim.prefab"
+ },
+ "Flower Drifter Anim": {
+  "zh": "幻形花虻",
+  "en": "Phacia",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Flower Drifter Anim.prefab"
+ },
+ "Forge Daughter Anim": {
+  "zh": "熔炉之女",
+  "en": "Forge Daughter",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Forge Daughter Anim.prefab"
+ },
+ "Garmond Anim": {
+  "zh": "失心加蒙德",
+  "en": "Lost Garmond",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet NPCs/Garmond Anim.prefab"
+ },
+ "Garmond Black Threaded Anim": {
+  "zh": "失心加蒙德",
+  "en": "Garmond Black Threaded",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet NPCs/Garmond Black Threaded Anim.prefab"
+ },
+ "Garmond NPC Anim": {
+  "zh": "加蒙德",
+  "en": "Garmond NPC",
+  "cat": "NPC",
+  "src": "Assets/Prefabs/Hornet NPCs/Garmond NPC Anim.prefab"
+ },
+ "Generic Pilgrims Anim": {
+  "zh": "朝圣者们",
+  "en": "Generic Pilgrims",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Generic Pilgrims Anim.prefab"
+ },
+ "Geo": {
+  "zh": "吉欧",
+  "en": "Geo",
+  "cat": "其他",
+  "src": "Assets/Animations/Items/Geo.prefab"
+ },
+ "Geo Rocks Deep Outskirts": {
+  "zh": "吉欧矿石",
+  "en": "Geo Rocks Deep Outskirts",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Breakable/Geo Rocks Deep Outskirts.prefab"
+ },
+ "Giant Centipede Anim": {
+  "zh": "噬钟者",
+  "en": "Bell Eater",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Giant Centipede Anim.prefab"
+ },
+ "Giant Flea Anim": {
+  "zh": "巨蚤",
+  "en": "Huge Flea",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Giant Flea Anim.prefab"
+ },
+ "Gilly Anim": {
+  "zh": "吉莉",
+  "en": "Gilly",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Gilly Anim.prefab"
+ },
+ "Gloom Beast Anim": {
+  "zh": "幽暗巨兽",
+  "en": "Gargant Gloom",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Gloom Beast Anim.prefab"
+ },
+ "Gnat Fly Anim": {
+  "zh": "蚋虻",
+  "en": "Gnat Fly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Gnat Fly Anim.prefab"
+ },
+ "Gnat Giant Anim": {
+  "zh": "螨母",
+  "en": "Mitemother",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Gnat Giant Anim.prefab"
+ },
+ "Grass Goomba Anim": {
+  "zh": "卷叶虫",
+  "en": "Leaf Roller",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Grass Goomba Anim.prefab"
+ },
+ "Grasshopper Child Anim": {
+  "zh": "金达尼尔",
+  "en": "Kindanir",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Grasshopper Child Anim.prefab"
+ },
+ "Grasshopper Fly Anim": {
+  "zh": "埃斯卡里昂",
+  "en": "Escalion",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Grasshopper Fly Anim.prefab"
+ },
+ "Grasshopper Slasher Anim": {
+  "zh": "维达尼尔",
+  "en": "Verdanir",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Grasshopper Slasher Anim.prefab"
+ },
+ "Great Gourmand Anim": {
+  "zh": "伟大的格洛",
+  "en": "Great Gourmand",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Great Gourmand Anim.prefab"
+ },
+ "Green Prince Kneel Anim": {
+  "zh": "绿王子",
+  "en": "Green Prince Kneel",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Green Prince Kneel Anim.prefab"
+ },
+ "Green Prince Stand Anim": {
+  "zh": "绿王子",
+  "en": "Green Prince Stand",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Green Prince Stand Anim.prefab"
+ },
+ "Green Prnce Sit Anim": {
+  "zh": "绿王子",
+  "en": "Green Prnce Sit",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Green Prnce Sit Anim.prefab"
+ },
+ "Grove Pilgrim Fly Anim": {
+  "zh": "残翼朝圣者",
+  "en": "Winged Pilgrim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Grove Pilgrim Fly Anim.prefab"
+ },
+ "Grub Farmer Anim": {
+  "zh": "斯堤克斯",
+  "en": "Grub Farmer",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Grub Farmer Anim.prefab"
+ },
+ "Grub Farmer Mimic Anim": {
+  "zh": "斯金克思",
+  "en": "Grub Farmer Mimic",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Grub Farmer Mimic Anim.prefab"
+ },
+ "HH Bartender Anim": {
+  "zh": "克雷吉",
+  "en": "HH Bartender",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/HH Bartender Anim.prefab"
+ },
+ "HH Patron Left Anim": {
+  "zh": "年迈的朝圣者",
+  "en": "HH Patron Left",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/HH Patron Left Anim.prefab"
+ },
+ "HH Patron Right Anim": {
+  "zh": "力竭的朝圣者",
+  "en": "HH Patron Right",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/HH Patron Right Anim.prefab"
+ },
+ "HUD Extras Anim": {
+  "zh": "HUD 附加件",
+  "en": "HUD Extras",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/HUD Extras Anim.prefab"
+ },
+ "HUD anim Steel Soul": {
+  "zh": "HUD 动画 钢魂",
+  "en": "HUD anim Steel Soul",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/HUD anim Steel Soul.prefab"
+ },
+ "Hanging Dummies Anim": {
+  "zh": "悬挂假人",
+  "en": "Hanging Dummies",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Hanging Dummies Anim.prefab"
+ },
+ "Harpoon Ring Ant Anim": {
+  "zh": "鱼叉环（蚁）",
+  "en": "Harpoon Ring Ant",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Harpoon Ring Ant Anim.prefab"
+ },
+ "Harpoon Ring Citadel Anim": {
+  "zh": "鱼叉环（圣城）",
+  "en": "Harpoon Ring Citadel",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Harpoon Ring Citadel Anim.prefab"
+ },
+ "Harpoon Ring Pinstress Anim": {
+  "zh": "鱼叉环（针姬）",
+  "en": "Harpoon Ring Pinstress",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Harpoon Ring Pinstress Anim.prefab"
+ },
+ "Harpoon_Ring_Seamstress Anim": {
+  "zh": "鱼叉环（织姬）",
+  "en": "Harpoon_Ring_Seamstress",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Harpoon_Ring_Seamstress Anim.prefab"
+ },
+ "Health Bugs": {
+  "zh": "生命虫",
+  "en": "Health Bugs",
+  "cat": "其他",
+  "src": "Assets/Animations/Items/Health/Health Bugs.prefab"
+ },
+ "Hollow Shade": {
+  "zh": "空洞之影",
+  "en": "Hollow Shade",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Hollow Shade.prefab"
+ },
+ "Hornet Boss Anim": {
+  "zh": "大黄蜂",
+  "en": "Hornet Boss",
+  "cat": "Boss",
+  "src": "Assets/Animations/Bosses/Hornet Boss Anim.prefab"
+ },
+ "Hornet Dragonfly Anim": {
+  "zh": "潘德拉",
+  "en": "Pendra",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Hornet Dragonfly Anim.prefab"
+ },
+ "Hornet Heart Grab Anim": {
+  "zh": "大黄蜂取心",
+  "en": "Hornet Heart Grab",
+  "cat": "其他",
+  "src": "Assets/Animations/Hornet/Hornet Heart Grab Anim.prefab"
+ },
+ "Hornet Revenge Crystal Anim": {
+  "zh": "黄蜂复仇水晶",
+  "en": "Hornet Revenge Crystal",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Hornet Revenge Crystal Anim.prefab"
+ },
+ "Hornet Strung Up Anim": {
+  "zh": "大黄蜂",
+  "en": "Hornet Strung Up",
+  "cat": "其他",
+  "src": "Assets/Animations/Hornet Strung Up Anim.prefab"
+ },
+ "Hunter Fan Inside Anim": {
+  "zh": "努努",
+  "en": "Hunter Fan Inside",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Hunter Fan Inside Anim.prefab"
+ },
+ "Hunter Fan Outside Anim": {
+  "zh": "努努",
+  "en": "Hunter Fan Outside",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Hunter Fan Outside Anim.prefab"
+ },
+ "Hunter Queen Anim": {
+  "zh": "斯卡尔歌后 卡梅莉塔",
+  "en": "Skarrsinger Karmelita",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Hunter Queen Anim.prefab"
+ },
+ "Huntress Anim": {
+  "zh": "女猎手",
+  "en": "Huntress",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Huntress Anim.prefab"
+ },
+ "Huntress Runt Anim": {
+  "zh": "幼兽",
+  "en": "Huntress Runt",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Huntress Runt Anim.prefab"
+ },
+ "Judge Child Anim": {
+  "zh": "蠕行幼虫",
+  "en": "Squirrm",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Judge Child Anim.prefab"
+ },
+ "Lace Anim": {
+  "zh": "蕾丝",
+  "en": "Lace",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Lace Anim.prefab"
+ },
+ "Lady Bug Anim": {
+  "zh": "洛迪",
+  "en": "Lady Bug",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Lady Bug Anim.prefab"
+ },
+ "Last Conductor NPC Anim": {
+  "zh": "巴拉多尔",
+  "en": "Last Conductor NPC",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Last Conductor NPC Anim.prefab"
+ },
+ "Last Judge Anim": {
+  "zh": "末代裁决者",
+  "en": "Last Judge",
+  "cat": "Boss",
+  "src": "Assets/Animations/Last Judge Anim.prefab"
+ },
+ "Librarian Anim": {
+  "zh": "卡迪尼乌斯",
+  "en": "Librarian",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Librarian Anim.prefab"
+ },
+ "Lightbearer Anim": {
+  "zh": "执灯者",
+  "en": "Lampbearer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Lightbearer Anim.prefab"
+ },
+ "Lilypad Fly Anim": {
+  "zh": "滑叶虫",
+  "en": "Leaf Glider",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Lilypad Fly Anim.prefab"
+ },
+ "Lilypad Plat Anim": {
+  "zh": "睡莲浮台",
+  "en": "Lilypad Plat",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Lilypad Plat Anim.prefab"
+ },
+ "Lost Lace Anim": {
+  "zh": "失心蕾丝",
+  "en": "Lost Lace",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Lost Lace Anim.prefab"
+ },
+ "Mantis Lords Anim": {
+  "zh": "螳螂领主",
+  "en": "Mantis Lords",
+  "cat": "Boss",
+  "src": "Assets/Animations/Bosses/Mantis Lords Anim.prefab"
+ },
+ "Mapper Anim": {
+  "zh": "沙克拉",
+  "en": "Mapper",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Mapper Anim.prefab"
+ },
+ "Mapper Sit Anim": {
+  "zh": "沙克拉",
+  "en": "Mapper Sit",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Mapper Sit Anim.prefab"
+ },
+ "Memory Spider Anim": {
+  "zh": "记忆蜘蛛",
+  "en": "Memory Spider",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Memory Spider Anim.prefab"
+ },
+ "Memory Weaver Anim": {
+  "zh": "记忆织网者",
+  "en": "Memory Weaver",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Memory Weaver Anim.prefab"
+ },
+ "Mite Anim": {
+  "zh": "暗螨",
+  "en": "Mite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Mite Anim.prefab"
+ },
+ "Mite Heavy Anim": {
+  "zh": "帷螨",
+  "en": "Drapemite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Mite Heavy Anim.prefab"
+ },
+ "Mite Trap Anim": {
+  "zh": "暗螨",
+  "en": "Mite",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Mite Trap Anim.prefab"
+ },
+ "MossBone Crawler Anim": {
+  "zh": "苔藓蠕虫",
+  "en": "Mossgrub",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/MossBone Crawler Anim.prefab"
+ },
+ "MossBone Crawler Fat Anim": {
+  "zh": "大型苔藓蠕虫",
+  "en": "Massive Mossgrub",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/MossBone Crawler Fat Anim.prefab"
+ },
+ "MossBone Fly Anim": {
+  "zh": "苔翼虫",
+  "en": "Mossmir",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/MossBone Fly Anim.prefab"
+ },
+ "Moss Creep Anim": {
+  "zh": "苔藓德鲁伊",
+  "en": "Moss Creep",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Moss Creep Anim.prefab"
+ },
+ "Moss Vine Anim": {
+  "zh": "苔藓藤蔓",
+  "en": "Moss Vine",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Moss Vine Anim.prefab"
+ },
+ "Mossbone Mother Anim": {
+  "zh": "苔藓之母",
+  "en": "Moss Mother",
+  "cat": "Boss",
+  "src": "Assets/Animations/Bosses/Mossbone Mother Anim.prefab"
+ },
+ "Mossbone Mother Cln": {
+  "zh": "苔藓之母",
+  "en": "Moss Mother",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Mossbone Mother Cln.prefab"
+ },
+ "Mottled Ant Child Anim": {
+  "zh": "花斑蚁幼体",
+  "en": "Mottled Ant Child",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Mottled Ant Child Anim.prefab"
+ },
+ "Mr Mushroom Anim": {
+  "zh": "蘑菇先生",
+  "en": "Mr Mushroom",
+  "cat": "NPC",
+  "src": "Assets/Animations/NPC/Mr Mushroom Anim.prefab"
+ },
+ "Nuu Window Anim": {
+  "zh": "努努的窗口",
+  "en": "Nuu Window",
+  "cat": "NPC",
+  "src": "Assets/Animations/NPC/Nuu Window Anim.prefab"
+ },
+ "Peak Mask Maker Anim": {
+  "zh": "面具制作师",
+  "en": "Peak Mask Maker",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Peak Mask Maker Anim.prefab"
+ },
+ "Phantom Anim": {
+  "zh": "幽影",
+  "en": "Phantom",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Phantom Anim.prefab"
+ },
+ "Pilgrim 01 Anim": {
+  "zh": "扑袭朝圣者",
+  "en": "Pilgrim Pouncer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 01 Anim.prefab"
+ },
+ "Pilgrim 01 Song Anim": {
+  "zh": "圣咏扑袭者",
+  "en": "Choir Pouncer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 01 Song Anim.prefab"
+ },
+ "Pilgrim 02 Anim": {
+  "zh": "壮硕朝圣者",
+  "en": "Pilgrim Hulk",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 02 Anim.prefab"
+ },
+ "Pilgrim 02 Song Anim": {
+  "zh": "圣咏尖角虫",
+  "en": "Choir Hornhead",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 02 Song Anim.prefab"
+ },
+ "Pilgrim 03 Anim": {
+  "zh": "伏地朝圣者",
+  "en": "Pilgrim Groveller",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 03 Anim.prefab"
+ },
+ "Pilgrim 03 Song Anim": {
+  "zh": "圣咏钟卫",
+  "en": "Choir Bellbearer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 03 Song Anim.prefab"
+ },
+ "Pilgrim 03 Understore Anim": {
+  "zh": "圣厂擦地工",
+  "en": "Underscrub",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 03 Understore Anim.prefab"
+ },
+ "Pilgrim 04 Anim": {
+  "zh": "角枪朝圣者",
+  "en": "Pilgrim Hornfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 04 Anim.prefab"
+ },
+ "Pilgrim 04 Song Anim": {
+  "zh": "圣咏飞虫",
+  "en": "Choir Flyer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 04 Song Anim.prefab"
+ },
+ "Pilgrim 05 Anim": {
+  "zh": "年迈朝圣者",
+  "en": "Elder Pilgrim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim 05 Anim.prefab"
+ },
+ "Pilgrim BellThrower Anim": {
+  "zh": "朝圣钟卫",
+  "en": "Pilgrim Bellbearer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim BellThrower Anim.prefab"
+ },
+ "Pilgrim Bellthrower Fly Anim": {
+  "zh": "有翼朝圣钟卫",
+  "en": "Winged Pilgrim Bellbearer",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Pilgrim Bellthrower Fly Anim.prefab"
+ },
+ "Pilgrim Chest Anim": {
+  "zh": "朝圣者宝箱",
+  "en": "Pilgrim Chest",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Pilgrim Chest Anim.prefab"
+ },
+ "Pilgrim Fisher Anim": {
+  "zh": "渔夫",
+  "en": "Pondcatcher",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Fisher Anim.prefab"
+ },
+ "Pilgrim Fisher Enemy Anim": {
+  "zh": "渔夫",
+  "en": "Pondcatcher",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Fisher Enemy Anim.prefab"
+ },
+ "Pilgrim Fisher NPC Anim": {
+  "zh": "渔夫",
+  "en": "Pondcatcher",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pilgrim Fisher NPC Anim.prefab"
+ },
+ "Pilgrim Fly Anim": {
+  "zh": "残翼朝圣者",
+  "en": "Winged Pilgrim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Fly Anim.prefab"
+ },
+ "Pilgrim Hiker Anim": {
+  "zh": "攀山朝圣者",
+  "en": "Pilgrim Hiker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Hiker Anim.prefab"
+ },
+ "Pilgrim Moss Spitter Anim": {
+  "zh": "苔蚀朝圣者",
+  "en": "Overgrown Pilgrim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Moss Spitter Anim.prefab"
+ },
+ "Pilgrim StaffWielder Anim": {
+  "zh": "引路朝圣者",
+  "en": "Pilgrim Guide",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim StaffWielder Anim.prefab"
+ },
+ "Pilgrim Staff Understore Anim": {
+  "zh": "圣厂清扫工",
+  "en": "Undersweep",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Staff Understore Anim.prefab"
+ },
+ "Pilgrim Stomper NPC Anim": {
+  "zh": "圣咏长老",
+  "en": "Choir Elder",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pilgrim Stomper NPC Anim.prefab"
+ },
+ "Pilgrim Stomper Song Anim": {
+  "zh": "圣咏长老",
+  "en": "Choir Elder",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Stomper Song Anim.prefab"
+ },
+ "Pilgrim Trap Anim": {
+  "zh": "朝圣者陷阱",
+  "en": "Pilgrim Trap",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pilgrim Trap Anim.prefab"
+ },
+ "Pilgrims Rest Shop Anim": {
+  "zh": "莫特",
+  "en": "Pilgrims Rest Shop",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pilgrims Rest Shop Anim.prefab"
+ },
+ "Pin Pilgrim Anim": {
+  "zh": "别针朝圣者",
+  "en": "Pin Pilgrim",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pin Pilgrim Anim.prefab"
+ },
+ "Pinstress Boss Anim": {
+  "zh": "针姬",
+  "en": "Pinstress",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet NPCs/Pinstress Boss Anim.prefab"
+ },
+ "Pinstress Interior Ground Sit Anim": {
+  "zh": "针姬",
+  "en": "Pinstress Interior Ground Sit",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pinstress Interior Ground Sit Anim.prefab"
+ },
+ "Pinstress Interior NPC Anim": {
+  "zh": "针姬",
+  "en": "Pinstress Interior NPC",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pinstress Interior NPC Anim.prefab"
+ },
+ "Pinstress Interior Sit NPC Anim": {
+  "zh": "针姬",
+  "en": "Pinstress Interior Sit NPC",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Pinstress Interior Sit NPC Anim.prefab"
+ },
+ "Plinney Inside Anim": {
+  "zh": "普林尼",
+  "en": "Plinney Inside",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Plinney Inside Anim.prefab"
+ },
+ "Plinney Outside Anim": {
+  "zh": "普林尼",
+  "en": "Plinney Outside",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Plinney Outside Anim.prefab"
+ },
+ "Poke Swimmer Anim": {
+  "zh": "旋角凯虫",
+  "en": "Spinebeak Kai",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Poke Swimmer Anim.prefab"
+ },
+ "Pond Skater Anim": {
+  "zh": "滑水者",
+  "en": "Pond Skipper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Pond Skater Anim.prefab"
+ },
+ "Projectiles": {
+  "zh": "投射物",
+  "en": "Projectiles",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Projectiles.prefab"
+ },
+ "Propellor Anim": {
+  "zh": "螺旋桨",
+  "en": "Propellor",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Propellor Anim.prefab"
+ },
+ "Raptured Citadel Anim": {
+  "zh": "异化圣城",
+  "en": "Raptured Citadel",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Raptured Citadel Anim.prefab"
+ },
+ "Relic Dealer Anim": {
+  "zh": "遗物商人",
+  "en": "Relic Dealer",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Relic Dealer Anim.prefab"
+ },
+ "Rhino Anim": {
+  "zh": "犀角掘地兽",
+  "en": "Rhinogrund",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Rhino Anim.prefab"
+ },
+ "Roachfeeder Short Anim": {
+  "zh": "蟑群牧者",
+  "en": "Roachcatcher",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roachfeeder Short Anim.prefab"
+ },
+ "Roachfeeder Tall Anim": {
+  "zh": "蟑螂饲养员",
+  "en": "Roachfeeder",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roachfeeder Tall Anim.prefab"
+ },
+ "Roachkeeper Anim": {
+  "zh": "蟑螂监管者",
+  "en": "Roachkeeper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roachkeeper Anim.prefab"
+ },
+ "Roachkeeper Chef Anim": {
+  "zh": "失格大厨 卢戈利",
+  "en": "Disgraced Chef Lugoli",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roachkeeper Chef Anim.prefab"
+ },
+ "Roachkeeper Chef Tiny Anim": {
+  "zh": "蟑螂厨师",
+  "en": "Roachserver",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roachkeeper Chef Tiny Anim.prefab"
+ },
+ "Rock Roller Anim": {
+  "zh": "燧甲虫",
+  "en": "Flintbeetle",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Rock Roller Anim.prefab"
+ },
+ "Roof Crab Anim": {
+  "zh": "悬峭兽",
+  "en": "Craggler",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Roof Crab Anim.prefab"
+ },
+ "Rosary Pilgrim Anim": {
+  "zh": "念珠朝圣者",
+  "en": "Covetous Pilgrim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Rosary Pilgrim Anim.prefab"
+ },
+ "Ruins Lift Anim": {
+  "zh": "遗迹升降机",
+  "en": "Ruins Lift",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Ruins Lift Anim.prefab"
+ },
+ "Scrollkeeper Anim": {
+  "zh": "诵经使",
+  "en": "Scrollreader",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Scrollkeeper Anim.prefab"
+ },
+ "Seamstress Anim": {
+  "zh": "织姬",
+  "en": "Seamstress",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Seamstress Anim.prefab"
+ },
+ "Seth Anim": {
+  "zh": "赛斯",
+  "en": "Shrine Guardian Seth",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Seth Anim.prefab"
+ },
+ "Seth NPC Anim": {
+  "zh": "赛斯",
+  "en": "Seth NPC",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Seth NPC Anim.prefab"
+ },
+ "Seth Stand NPC Anim": {
+  "zh": "赛斯",
+  "en": "Seth Stand NPC",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Seth Stand NPC Anim.prefab"
+ },
+ "Shakra Rest Anim": {
+  "zh": "沙克拉",
+  "en": "Shakra Rest",
+  "cat": "NPC",
+  "src": "Assets/Animations/NPC/Shakra Rest Anim.prefab"
+ },
+ "Shell Fossil Mimic Anim": {
+  "zh": "碎甲突袭者",
+  "en": "Shardillard",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Shell Fossil Mimic Anim.prefab"
+ },
+ "Shellwood Bounce Bloom Anim": {
+  "zh": "壳木弹跳花",
+  "en": "Shellwood Bounce Bloom",
+  "cat": "其他",
+  "src": "Assets/Animations/Hornet/Shellwood Bounce Bloom Anim.prefab"
+ },
+ "Shellwood Goomba Anim": {
+  "zh": "壳木蚋虫",
+  "en": "Shellwood Gnat",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Shellwood Goomba Anim.prefab"
+ },
+ "Shellwood Vine Anim": {
+  "zh": "壳木藤蔓",
+  "en": "Shellwood Vine",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Shellwood Vine Anim.prefab"
+ },
+ "Shellwood Wasp Anim": {
+  "zh": "木蜂",
+  "en": "Wood Wasp",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Shellwood Wasp Anim.prefab"
+ },
+ "Sherma Anim": {
+  "zh": "谢尔玛",
+  "en": "Sherma",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Sherma Anim.prefab"
+ },
+ "Sherma Caretaker Anim": {
+  "zh": "谢尔玛",
+  "en": "Sherma Caretaker",
+  "cat": "NPC",
+  "src": "Assets/Animations/NPC/Sherma Caretaker Anim.prefab"
+ },
+ "Shield Dockworker Anim": {
+  "zh": "烟岩筛工",
+  "en": "Smokerock Sifter",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Shield Dockworker Anim.prefab"
+ },
+ "Silk Boss Anim": {
+  "zh": "崇高圣母 灵丝",
+  "en": "Grand Mother Silk",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Silk Boss Anim.prefab"
+ },
+ "Silk Boss Arm Anim": {
+  "zh": "崇高圣母 灵丝",
+  "en": "Grand Mother Silk",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet/Silk Boss Arm Anim.prefab"
+ },
+ "Silk Boss DeathEmbrace Anim": {
+  "zh": "崇高圣母 灵丝",
+  "en": "Grand Mother Silk",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Silk Boss DeathEmbrace Anim.prefab"
+ },
+ "Silk Heart Anim": {
+  "zh": "灵丝之心",
+  "en": "Silk Heart",
+  "cat": "其他",
+  "src": "Assets/Animations/Items/Silk Heart Anim.prefab"
+ },
+ "Silk Possession Anim": {
+  "zh": "灵丝附体",
+  "en": "Silk Possession",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Silk Possession Anim.prefab"
+ },
+ "Skull King Anim": {
+  "zh": "颅骨暴君",
+  "en": "Skull Tyrant",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Skull King Anim.prefab"
+ },
+ "Slab Cloak Scene Anim": {
+  "zh": "罪石斗篷场景",
+  "en": "Slab Cloak Scene",
+  "cat": "其他",
+  "src": "Assets/Animations/Slab Cloak Scene Anim.prefab"
+ },
+ "Slab Fly Broodmother Anim": {
+  "zh": "育母",
+  "en": "Broodmother",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Broodmother Anim.prefab"
+ },
+ "Slab Fly Large Anim": {
+  "zh": "狱卒蝇",
+  "en": "Wardenfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Large Anim.prefab"
+ },
+ "Slab Fly Large Cage Anim": {
+  "zh": "狱卒蝇",
+  "en": "Wardenfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Large Cage Anim.prefab"
+ },
+ "Slab Fly Large Dead Anim": {
+  "zh": "狱卒蝇",
+  "en": "Wardenfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Large Dead Anim.prefab"
+ },
+ "Slab Fly Mid Anim": {
+  "zh": "看守蝇",
+  "en": "Guardfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Mid Anim.prefab"
+ },
+ "Slab Fly Small Anim": {
+  "zh": "痂蝇",
+  "en": "Scabfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Small Anim.prefab"
+ },
+ "Slab Fly Small Fresh Anim": {
+  "zh": "新生蝇",
+  "en": "Freshfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Small Fresh Anim.prefab"
+ },
+ "Slab Fly Vomit Anim": {
+  "zh": "看守蝇",
+  "en": "Guardfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Fly Vomit Anim.prefab"
+ },
+ "Slab Prisoner Anim": {
+  "zh": "悔罪者",
+  "en": "Penitent",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Slab Prisoner Anim.prefab"
+ },
+ "Slab Prisoner Fly Anim": {
+  "zh": "弱小悔罪者",
+  "en": "Puny Penitent",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Prisoner Fly Anim.prefab"
+ },
+ "Slab Prisoner Leaper Anim": {
+  "zh": "悔罪者",
+  "en": "Penitent",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Slab Prisoner Leaper Anim.prefab"
+ },
+ "Small Crab Anim": {
+  "zh": "小悬峭兽",
+  "en": "Cragglite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Small Crab Anim.prefab"
+ },
+ "Snail Shamans Anim": {
+  "zh": "蜗牛萨满",
+  "en": "Snail Shamans",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Snail Shamans Anim.prefab"
+ },
+ "Song Administrator Anim": {
+  "zh": "圣咏大臣",
+  "en": "Minister",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Administrator Anim.prefab"
+ },
+ "Song Automaton 01 Anim": {
+  "zh": "机枢咏者",
+  "en": "Cogwork Choirbug",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton 01 Anim.prefab"
+ },
+ "Song Automaton 02 Anim": {
+  "zh": "机枢清道夫",
+  "en": "Cogwork Cleanser",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton 02 Anim.prefab"
+ },
+ "Song Automaton Ball Anim": {
+  "zh": "机枢击钹者",
+  "en": "Cogwork Clapper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Ball Anim.prefab"
+ },
+ "Song Automaton Fly Anim": {
+  "zh": "机枢工蜂",
+  "en": "Cogworker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Fly Anim.prefab"
+ },
+ "Song Automaton Fly Spike Anim": {
+  "zh": "机枢棘球",
+  "en": "Cogwork Spine",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Fly Spike Anim.prefab"
+ },
+ "Song Automaton Goomba Anim": {
+  "zh": "机枢巡游者",
+  "en": "Cogwork Crawler",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Goomba Anim.prefab"
+ },
+ "Song Automaton Shield Anim": {
+  "zh": "机枢守卫",
+  "en": "Cogwork Defender",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Shield Anim.prefab"
+ },
+ "Song Automaton Tiny Anim": {
+  "zh": "机枢工蜂",
+  "en": "Cogworker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Automaton Tiny Anim.prefab"
+ },
+ "Song Creeper Anim": {
+  "zh": "殡葬师",
+  "en": "Mortician",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Creeper Anim.prefab"
+ },
+ "Song Golem Anim": {
+  "zh": "第四圣咏团",
+  "en": "Fourth Chorus",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Song Golem Anim.prefab"
+ },
+ "Song Handmaiden Anim": {
+  "zh": "丝偶侍女",
+  "en": "Clawmaiden",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Handmaiden Anim.prefab"
+ },
+ "Song Heavy Sentry Anim": {
+  "zh": "圣咏槌手",
+  "en": "Choir Clapper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Heavy Sentry Anim.prefab"
+ },
+ "Song Knight Anim": {
+  "zh": "次席戍卫",
+  "en": "Second Sentinel",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Song Knight Anim.prefab"
+ },
+ "Song Lever Anim": {
+  "zh": "圣咏拉杆",
+  "en": "Song Lever",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Song Lever Anim.prefab"
+ },
+ "Song Pilgrim 01 Anim": {
+  "zh": "圣咏特使",
+  "en": "Envoy",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Pilgrim 01 Anim.prefab"
+ },
+ "Song Pilgrim 02 Anim": {
+  "zh": "医师",
+  "en": "Surgeon",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Pilgrim 02 Anim.prefab"
+ },
+ "Song Pilgrim 03 Anim": {
+  "zh": "圣咏使徒",
+  "en": "Choristor",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Pilgrim 03 Anim.prefab"
+ },
+ "Song Pilgrim Maestro Anim": {
+  "zh": "圣咏指挥",
+  "en": "Maestro",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Pilgrim Maestro Anim.prefab"
+ },
+ "Song Reed Anim": {
+  "zh": "簧片战士",
+  "en": "Reed",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Reed Anim.prefab"
+ },
+ "Song Reed Grand Anim": {
+  "zh": "精英簧片战士",
+  "en": "Grand Reed",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Reed Grand Anim.prefab"
+ },
+ "Song Scholar Acolyte Anim": {
+  "zh": "书库之子",
+  "en": "Vaultborn",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Scholar Acolyte Anim.prefab"
+ },
+ "Song Threaded Husk Anim": {
+  "zh": "残丝躯壳",
+  "en": "Dreg Husk",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Threaded Husk Anim.prefab"
+ },
+ "Song Threaded Husk Spin Anim": {
+  "zh": "残丝轮骸",
+  "en": "Dregwheel",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Song Threaded Husk Spin Anim.prefab"
+ },
+ "Spike Lazy Flyer Anim": {
+  "zh": "伊莫巴",
+  "en": "Imoba",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Spike Lazy Flyer Anim.prefab"
+ },
+ "Spike Swimmer Anim": {
+  "zh": "钢棘凯虫",
+  "en": "Steelspine Kai",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Spike Swimmer Anim.prefab"
+ },
+ "Spine Floater Anim": {
+  "zh": "绒棘虫",
+  "en": "Hoker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Spine Floater Anim.prefab"
+ },
+ "Spinner Anim": {
+  "zh": "黑寡妇",
+  "en": "Widow",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Spinner Anim.prefab"
+ },
+ "Splinter Queen Anim": {
+  "zh": "碎裂者长姊",
+  "en": "Sister Splinter",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Splinter Queen Anim.prefab"
+ },
+ "Sprintmaster Anim": {
+  "zh": "斯威夫特",
+  "en": "Sprintmaster",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Sprintmaster Anim.prefab"
+ },
+ "Sprintmaster Bounce Pod Anim": {
+  "zh": "斯威夫特弹跳荚",
+  "en": "Sprintmaster Bounce Pod",
+  "cat": "其他",
+  "src": "Assets/Animations/Hornet/Sprintmaster Bounce Pod Anim.prefab"
+ },
+ "Sprintmaster Companion Anim": {
+  "zh": "斯威夫特的伙伴",
+  "en": "Sprintmaster Companion",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Sprintmaster Companion Anim.prefab"
+ },
+ "Steel Sentinel Anim": {
+  "zh": "梓",
+  "en": "Steel Sentinel",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Steel Sentinel Anim.prefab"
+ },
+ "Steel Servant Anim": {
+  "zh": "苏拉",
+  "en": "Steel Servant",
+  "cat": "NPC",
+  "src": "Assets/Animations/NPC/Steel Servant Anim.prefab"
+ },
+ "Stick Insect Anim": {
+  "zh": "碎裂者",
+  "en": "Splinter",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Stick Insect Anim.prefab"
+ },
+ "Stick Insect Charger Anim": {
+  "zh": "尖角碎裂者",
+  "en": "Splinterhorn",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Stick Insect Charger Anim.prefab"
+ },
+ "Stick Insect Flyer Anim": {
+  "zh": "裂皮碎裂者",
+  "en": "Splinterbark",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Stick Insect Flyer Anim.prefab"
+ },
+ "Strikes": {
+  "zh": "打击特效",
+  "en": "Strikes",
+  "cat": "其他",
+  "src": "Assets/Animations/Effects/Strikes.prefab"
+ },
+ "Strum String Anim": {
+  "zh": "拨弦",
+  "en": "Strum String",
+  "cat": "其他",
+  "src": "Assets/Animations/Strum String Anim.prefab"
+ },
+ "Surface Scuttler Anim": {
+  "zh": "沙行虫",
+  "en": "Skrill",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Surface Scuttler Anim.prefab"
+ },
+ "Swamp Barnacle Anim": {
+  "zh": "巴纳克",
+  "en": "Barnak",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Barnacle Anim.prefab"
+ },
+ "Swamp Bounce Pod Anim": {
+  "zh": "沼泽弹跳荚",
+  "en": "Swamp Bounce Pod",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Swamp Bounce Pod Anim.prefab"
+ },
+ "Swamp Drifter Anim": {
+  "zh": "娥叶虫",
+  "en": "Mothleaf Lagnia",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Drifter Anim.prefab"
+ },
+ "Swamp Ductsucker Anim": {
+  "zh": "腐殖吮吸者",
+  "en": "Ductsucker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Ductsucker Anim.prefab"
+ },
+ "Swamp Goomba Anim v2": {
+  "zh": "沼泽螨",
+  "en": "Miremite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Goomba Anim v2.prefab"
+ },
+ "Swamp Mosquito Anim": {
+  "zh": "沼栖飞蚋",
+  "en": "Swamp Squit",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Mosquito Anim.prefab"
+ },
+ "Swamp Mosquito Bomb Anim": {
+  "zh": "沼栖飞蚋",
+  "en": "Swamp Squit",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Mosquito Bomb Anim.prefab"
+ },
+ "Swamp Muckman Anim": {
+  "zh": "斯提金猎手",
+  "en": "Stilkin",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Muckman Anim.prefab"
+ },
+ "Swamp Muckman Tall Anim": {
+  "zh": "斯提金捕手",
+  "en": "Stilkin Trapper",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Muckman Tall Anim.prefab"
+ },
+ "Swamp Shaman Anim": {
+  "zh": "伟大的格洛",
+  "en": "Groal the Great",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Swamp Shaman Anim.prefab"
+ },
+ "Swamp Trap Anim": {
+  "zh": "沼泽陷阱",
+  "en": "Swamp Trap",
+  "cat": "其他",
+  "src": "Assets/Animations/Swamp Trap Anim.prefab"
+ },
+ "Tar Slug Anim": {
+  "zh": "熔岩蛞蝓",
+  "en": "Lavalug",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Tar Slug Anim.prefab"
+ },
+ "Tar Slug Huge Anim": {
+  "zh": "成年熔岩蛞蝓",
+  "en": "Lavalarga",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Tar Slug Huge Anim.prefab"
+ },
+ "Thick Silk Vine Anim": {
+  "zh": "粗丝藤",
+  "en": "Thick Silk Vine",
+  "cat": "其他",
+  "src": "Assets/Sprites/Scenery/Hornet_Core/Interactive/Thick_Silk_Vines/Thick Silk Vine Anim.prefab"
+ },
+ "Tiny Brood Mother Anim": {
+  "zh": "育母幼虫",
+  "en": "Tiny Brood Mother",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Tiny Brood Mother Anim.prefab"
+ },
+ "Tiny Dragonfly Anim": {
+  "zh": "小蜻蜓",
+  "en": "Tiny Dragonfly",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Tiny Dragonfly Anim.prefab"
+ },
+ "Tiny Moss Fly Anim": {
+  "zh": "苔藓小飞虫",
+  "en": "Tiny Moss Fly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Tiny Moss Fly Anim.prefab"
+ },
+ "Tormented Trobbio Anim": {
+  "zh": "痛苦的特罗比奥",
+  "en": "Tormented Trobbio",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Tormented Trobbio Anim.prefab"
+ },
+ "Trobbio Anim": {
+  "zh": "特罗比奥",
+  "en": "Trobbio",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Trobbio Anim.prefab"
+ },
+ "Trobbio TrapdoorWatch Anim": {
+  "zh": "特罗比奥",
+  "en": "Trobbio",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Trobbio TrapdoorWatch Anim.prefab"
+ },
+ "UI_Inventory_animations": {
+  "zh": "UI 背包动画",
+  "en": "UI_Inventory_animations",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/UI_Inventory_animations.prefab"
+ },
+ "UI Journal Anim": {
+  "zh": "UI 图鉴",
+  "en": "UI Journal",
+  "cat": "其他",
+  "src": "Assets/Animations/UI/UI Journal Anim.prefab"
+ },
+ "Understore Automaton Anim": {
+  "zh": "机枢飞工",
+  "en": "Cogwork Underfly",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Automaton Anim.prefab"
+ },
+ "Understore Heavy Anim": {
+  "zh": "圣厂维修工",
+  "en": "Undercrank",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Heavy Anim.prefab"
+ },
+ "Understore Large Worker Anim": {
+  "zh": "圣厂大型工虫",
+  "en": "Understore Large Worker",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Understore Large Worker Anim.prefab"
+ },
+ "Understore Mite Giant Anim": {
+  "zh": "巨型帷螨",
+  "en": "Giant Drapemite",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Mite Giant Anim.prefab"
+ },
+ "Understore Poker Anim": {
+  "zh": "圣厂戳刺工",
+  "en": "Underpoke",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Poker Anim.prefab"
+ },
+ "Understore Small Anim": {
+  "zh": "圣厂工虫",
+  "en": "Underworker",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Small Anim.prefab"
+ },
+ "Understore Thrower Anim": {
+  "zh": "圣厂投掷工",
+  "en": "Underloft",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Understore Thrower Anim.prefab"
+ },
+ "Updraft Flier Anim": {
+  "zh": "上升气流飞虫",
+  "en": "Updraft Flier",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Updraft Flier Anim.prefab"
+ },
+ "Vampire Gnat Anim": {
+  "zh": "荒沼翼主",
+  "en": "Moorwing",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Vampire Gnat Anim.prefab"
+ },
+ "Vespa Boss Anim": {
+  "zh": "蜂后维斯帕",
+  "en": "Vespa Boss",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Vespa Boss Anim.prefab"
+ },
+ "WaterDrip": {
+  "zh": "水滴",
+  "en": "WaterDrip",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Effects/WaterDrip.prefab"
+ },
+ "Water_effects": {
+  "zh": "水面特效",
+  "en": "Water_effects",
+  "cat": "其他",
+  "src": "Assets/Animations/Scenery/Effects/Water_effects.prefab"
+ },
+ "Weaver Servitor Anim": {
+  "zh": "仆从伊格尼姆",
+  "en": "Servitor Ignim",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Weaver Servitor Anim.prefab"
+ },
+ "Weaver Servitor Large Anim": {
+  "zh": "仆从博兰",
+  "en": "Servitor Boran",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Weaver Servitor Large Anim.prefab"
+ },
+ "Weaver WebShot Scene Anim": {
+  "zh": "织网者喷丝场景",
+  "en": "Weaver WebShot Scene",
+  "cat": "其他",
+  "src": "Assets/Animations/Weaver WebShot Scene Anim.prefab"
+ },
+ "White Palace Fly Anim": {
+  "zh": "翅膀傀儡",
+  "en": "Wingmould",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/White Palace Fly Anim.prefab"
+ },
+ "Wisp Bounce Pod Anim": {
+  "zh": "火灵",
+  "en": "Wisp",
+  "cat": "小怪",
+  "src": "Assets/Animations/Enemies/Wisp Bounce Pod Anim.prefab"
+ },
+ "Wisp Fireball Anim": {
+  "zh": "火灵",
+  "en": "Wisp",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Wisp Fireball Anim.prefab"
+ },
+ "Witch Cluster Vine Anim": {
+  "zh": "女巫丛藤",
+  "en": "Witch Cluster Vine",
+  "cat": "其他",
+  "src": "Assets/Animations/Props/Witch Cluster Vine Anim.prefab"
+ },
+ "Wood Witch Anim": {
+  "zh": "灰根",
+  "en": "Wood Witch",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Wood Witch Anim.prefab"
+ },
+ "Wraith Anim": {
+  "zh": "丝魂",
+  "en": "Wraith",
+  "cat": "小怪",
+  "src": "Assets/Animations/Hornet Enemies/Wraith Anim.prefab"
+ },
+ "Zap Nest Anim": {
+  "zh": "电荷巢穴",
+  "en": "Zap Nest",
+  "cat": "Boss",
+  "src": "Assets/Animations/Hornet Enemies/Zap Nest Anim.prefab"
+ },
+ "Zaza Lone Anim": {
+  "zh": "扎扎",
+  "en": "Zaza Lone",
+  "cat": "NPC",
+  "src": "Assets/Animations/Hornet NPCs/Zaza Lone Anim.prefab"
+ }
+}

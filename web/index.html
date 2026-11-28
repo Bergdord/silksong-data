@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>丝之歌图鉴 — Three.js 查看器</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0d12; color: #dfe3ea;
+               font-family: "Microsoft YaHei", system-ui, sans-serif; }
+  #c { position: fixed; inset: 0; display: block; }
+  #sidebar { position: fixed; top: 0; left: 0; bottom: 0; width: 300px; z-index: 10;
+             background: rgba(13,16,24,.92); backdrop-filter: blur(6px);
+             border-right: 1px solid #232a38; display: flex; flex-direction: column; }
+  #sidebar h1 { font-size: 17px; margin: 14px 16px 6px; letter-spacing: 1px; }
+  #sidebar h1 small { color: #7f8ba0; font-weight: normal; font-size: 11px; }
+  #tabs { display: flex; gap: 6px; padding: 6px 12px; }
+  .tab { flex: 1; text-align: center; padding: 6px 0; border-radius: 6px; cursor: pointer;
+         background: #1a2130; border: 1px solid #26304a; font-size: 13px; user-select: none; }
+  .tab.on { background: #2c3d6e; border-color: #4763c0; }
+  #search { margin: 6px 12px 8px; }
+  #search input { width: 100%; box-sizing: border-box; padding: 7px 10px; border-radius: 6px;
+                  background: #141a26; border: 1px solid #26304a; color: #dfe3ea; outline: none; }
+  #list { flex: 1; overflow-y: auto; padding: 0 8px 12px; }
+  .item { padding: 7px 10px; border-radius: 6px; cursor: pointer; font-size: 13px;
+          display: flex; justify-content: space-between; align-items: center; }
+  .item:hover { background: #1b2434; }
+  .item.on { background: #2c3d6e; }
+  .item .en { color: #7f8ba0; font-size: 11px; margin-left: 8px; overflow: hidden;
+              text-overflow: ellipsis; white-space: nowrap; }
+  .item .cl { color: #5f6d85; font-size: 11px; }
+  .item .badge { font-size: 10px; padding: 1px 6px; border-radius: 4px; margin-left: 8px;
+                 background: #6e2a2a; color: #ffb0a0; border: 1px solid #a24343; }
+  .item.isboss span:first-child { color: #ffc9a0; }
+  #collapse { position: absolute; top: 12px; right: 10px; width: 26px; height: 26px;
+              padding: 0; line-height: 24px; text-align: center; font-size: 13px; }
+  #sidebar h1 { padding-right: 34px; }
+  body.collapsed #sidebar { transform: translateX(-100%); }
+  #expand { position: fixed; top: 12px; left: 12px; z-index: 11; display: none;
+            width: 34px; height: 34px; padding: 0; font-size: 15px; }
+  body.collapsed #expand { display: block; }
+  #count { padding: 6px 14px; color: #7f8ba0; font-size: 11px; border-top: 1px solid #232a38; }
+  #tip { position: fixed; z-index: 30; pointer-events: none; display: none;
+         background: rgba(10,14,22,.95); border: 1px solid #3a4a70; padding: 6px 10px;
+         border-radius: 6px; font-size: 13px; max-width: 320px; }
+  #tip small { color: #8fa0bd; display: block; }
+  #hud { position: fixed; top: 10px; right: 14px; z-index: 10; text-align: right;
+         color: #9fb0cc; font-size: 12px; text-shadow: 0 1px 2px #000; }
+  #detailbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; display: none;
+               padding: 10px 16px 14px; background: linear-gradient(transparent, rgba(8,10,16,.92) 30%);
+               align-items: flex-end; gap: 14px; flex-wrap: wrap; }
+  button, select { background: #1a2130; color: #dfe3ea; border: 1px solid #26304a;
+                   border-radius: 6px; padding: 7px 12px; font-size: 13px; cursor: pointer;
+                   font-family: inherit; }
+  button:hover, select:hover { background: #24304a; }
+  button.on { background: #2c3d6e; border-color: #4763c0; }
+  select, #clipsel { background: #1a2130; color: #dfe3ea; border: 1px solid #26304a;
+                     border-radius: 6px; padding: 7px 10px; font-size: 13px; cursor: pointer;
+                     font-family: inherit; width: 260px; }
+  #clipsel option { background: #141a26; }
+  #frameinfo { font-size: 12px; color: #8fa0bd; min-width: 110px; }
+  #back { font-weight: bold; }
+  #loading { position: fixed; inset: 0; z-index: 40; display: flex; align-items: center;
+             justify-content: center; background: #0b0d12; font-size: 15px; color: #8fa0bd;
+             flex-direction: column; gap: 10px; }
+  #nomsg { position: fixed; left: 320px; top: 20px; z-index: 9; color: #8fa0bd; font-size: 13px;
+           display: none; }
+  a { color: #7fa7ff; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="loading">加载中… <span id="ldp">0%</span><small>图鉴缩略图后台载入，可先浏览列表</small></div>
+<div id="sidebar">
+  <h1>丝之歌 · 图鉴查看器 <small>Three.js</small></h1>
+  <button id="collapse" title="收起侧栏">«</button>
+  <div id="tabs">
+    <div class="tab on" data-f="全部">全部</div>
+    <div class="tab" data-f="Boss">Boss</div>
+    <div class="tab" data-f="小怪">小怪</div>
+    <div class="tab" data-f="NPC">NPC</div>
+    <div class="tab" data-f="其他">其他</div>
+  </div>
+  <div id="search"><input id="q" placeholder="搜索 中文名 / 英文名…" autofocus></div>
+  <div id="list"></div>
+  <div id="count"></div>
+</div>
+<button id="expand" title="展开侧栏">☰</button>
+<div id="tip"></div>
+<div id="nomsg"></div>
+<div id="hud">总览：拖动旋转 · 滚轮缩放 · 点击查看动画</div>
+<div id="detailbar">
+  <button id="back">← 返回总览</button>
+  <div>
+    <div id="dname" style="font-size:18px;font-weight:bold;"></div>
+    <div id="dsrc" style="font-size:11px;color:#7f8ba0;"></div>
+  </div>
+  <select id="clipsel" title="选择动作"></select>
+  <button id="play">⏸ 暂停</button>
+  <button id="prevf">⏮ 帧</button>
+  <button id="nextf">帧 ⏭</button>
+  <select id="speed">
+    <option value="0.25">0.25×</option>
+    <option value="0.5">0.5×</option>
+    <option value="1" selected>1×</option>
+    <option value="2">2×</option>
+    <option value="4">4×</option>
+  </select>
+  <div id="frameinfo"></div>
+</div>
+<script type="importmap">
+{ "imports": {
+    "three": "./three.module.js",
+    "three/addons/controls/OrbitControls.js": "./OrbitControls.js"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(innerWidth, innerHeight);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x0b0d12);
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 3000);
+camera.position.set(0, -14, 26);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+
+addEventListener('resize', () => {
+  renderer.setSize(innerWidth, innerHeight);
+  camera.aspect = innerWidth / innerHeight;
+  camera.updateProjectionMatrix();
+});
+
+/* ---------------- data ---------------- */
+const CATS = ['怪物', 'NPC', '其他'];
+let INDEX = [];
+let filter = '全部', query = '';
+let current = null;            // selected index entry
+fetch('data/index.json').then(r => r.json()).then(d => { INDEX = d; buildList(); layout(); });
+
+/* ---------------- gallery ---------------- */
+const gallery = new THREE.Group();
+scene.add(gallery);
+const texLoader = new THREE.TextureLoader();
+const raycaster = new THREE.Raycaster();
+const pointer = new THREE.Vector2();
+const planeGeo = new THREE.PlaneGeometry(1, 1);
+let tiles = [];      // {mesh, entry}
+let hoverTile = null;
+let loadQueue = [], loading = 0;
+const MAX_CONC = 16;
+
+function makeTile(entry) {
+  const mat = new THREE.MeshBasicMaterial({ color: 0x141a26, side: THREE.DoubleSide });
+  const m = new THREE.Mesh(planeGeo, mat);
+  m.userData.entry = entry;
+  gallery.add(m);
+  tiles.push({ mesh: m, entry, loaded: false });
+  loadQueue.push(tiles[tiles.length - 1]);
+  return m;
+}
+
+function pumpLoad() {
+  while (loading < MAX_CONC && loadQueue.length) {
+    const t = loadQueue.shift();
+    if (!t.entry.thumb) { continue; }
+    loading++;
+    texLoader.load(t.entry.thumb, tex => {
+      tex.colorSpace = THREE.SRGBColorSpace;
+      t.mesh.material.map = tex;
+      t.mesh.material.color.set(0xffffff);
+      t.mesh.material.needsUpdate = true;
+      loading--;
+      const ld = document.getElementById('ldp');
+      const done = tiles.length - loadQueue.length;
+      if (ld) ld.textContent = Math.round(done / Math.max(tiles.length, 1) * 100) + '%';
+      pumpLoad();
+    }, undefined, () => { loading--; pumpLoad(); });
+  }
+}
+
+function layout() {
+  const vis = tiles.filter(t => match(t.entry));
+  const perRow = 16, gap = 1.18;
+  vis.forEach((t, i) => {
+    const row = Math.floor(i / perRow), col = i % perRow;
+    const rowCount = Math.min(perRow, vis.length - row * perRow);
+    t.mesh.visible = true;
+    t.mesh.position.set((col - (rowCount - 1) / 2) * gap,
+                        -(row * gap) + 4, 0);
+  });
+  tiles.filter(t => !match(t.entry)).forEach(t => { t.mesh.visible = false; });
+  document.getElementById('count').textContent = `显示 ${vis.length} / ${INDEX.length} 个角色`;
+}
+
+function match(e) {
+  if (filter !== '全部' && e.cat !== filter) return false;
+  if (query) {
+    const q = query.toLowerCase();
+    if (!(e.zh && e.zh.includes(query)) && !e.en.toLowerCase().includes(q)
+        && !(e.src && e.src.toLowerCase().includes(q))) return false;
+  }
+  return true;
+}
+
+function relayoutCamera() {
+  const vis = tiles.filter(t => t.mesh.visible).length;
+  const rows = Math.ceil(vis / 16);
+  camera.position.set(0, -Math.min(rows * 1.18 * 0.55, 14), Math.max(rows * 1.18 * 0.9, 10));
+  controls.target.set(0, -rows * 1.18 * 0.35 + 2, 0);
+}
+
+/* ---------------- list ui ---------------- */
+function buildList() {
+  const list = document.getElementById('list');
+  list.innerHTML = '';
+  const shown = INDEX.filter(match);
+  for (const e of shown) {
+    const div = document.createElement('div');
+    div.className = 'item' + (current === e ? ' on' : '') + (e.cat === 'Boss' ? ' isboss' : '');
+    div.innerHTML = `<span>${e.zh || e.en}</span>${e.cat === 'Boss' ? '<span class="badge">Boss</span>' : ''}`;
+    div.onclick = () => openDetail(e);
+    list.appendChild(div);
+  }
+  document.getElementById('count').textContent = `显示 ${shown.length} / ${INDEX.length} 个角色`;
+}
+
+document.getElementById('collapse').onclick = () => document.body.classList.add('collapsed');
+document.getElementById('expand').onclick = () => document.body.classList.remove('collapsed');
+
+document.querySelectorAll('.tab').forEach(t => t.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
+  t.classList.add('on');
+  filter = t.dataset.f;
+  buildList(); layout();
+});
+document.getElementById('q').oninput = ev => {
+  query = ev.target.value.trim();
+  buildList(); layout();
+};
+
+/* ---------------- picking ---------------- */
+addEventListener('pointermove', ev => {
+  if (mode !== 'gallery') { tip.style.display = 'none'; return; }
+  pointer.set(ev.clientX / innerWidth * 2 - 1, -(ev.clientY / innerHeight) * 2 + 1);
+  raycaster.setFromCamera(pointer, camera);
+  const hit = raycaster.intersectObjects(tiles.filter(t => t.mesh.visible).map(t => t.mesh))[0];
+  if (hit) {
+    const e = hit.object.userData.entry;
+    if (hoverTile && hoverTile !== hit.object) hoverTile.material.emissive?.set?.(0x000000);
+    hoverTile = hit.object;
+    tip.style.display = 'block';
+    tip.style.left = (ev.clientX + 14) + 'px';
+    tip.style.top = (ev.clientY + 12) + 'px';
+    tip.innerHTML = `<b>${e.zh || e.en}</b><small>${e.cat} · ${e.nclips} 个动作<br>${e.src}</small>`;
+  } else { tip.style.display = 'none'; hoverTile = null; }
+});
+const tip = document.getElementById('tip');
+addEventListener('click', ev => {
+  if (mode !== 'gallery' || ev.target.closest('#sidebar') || ev.target.closest('#detailbar')) return;
+  pointer.set(ev.clientX / innerWidth * 2 - 1, -(ev.clientY / innerHeight) * 2 + 1);
+  raycaster.setFromCamera(pointer, camera);
+  const hit = raycaster.intersectObjects(tiles.filter(t => t.mesh.visible).map(t => t.mesh))[0];
+  if (hit) openDetail(hit.object.userData.entry);
+});
+
+/* ---------------- detail / animation ---------------- */
+const stage = new THREE.Group();
+stage.visible = false;
+scene.add(stage);
+let mode = 'gallery';
+let unit = null;          // loaded unit data
+let spriteGeoCache = new Map();
+let mesh = null;
+let clip = null, clipT = 0, playing = true, speed = 1;
+let camOrtho = new THREE.OrthographicCamera(-1, 1, 1, -1, 0.1, 3000);
+camOrtho.position.set(0, 0, 100);
+camOrtho.lookAt(0, 0, 0);
+
+function quadGeometry(ci, si) {
+  const k = ci + ':' + si;
+  if (spriteGeoCache.has(k)) return spriteGeoCache.get(k);
+  const q = unit.colls[ci].sp[si];
+  const g = new THREE.BufferGeometry();
+  g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([
+    q[0], q[1], 0, q[2], q[3], 0, q[4], q[5], 0, q[6], q[7], 0]), 3));
+  g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array([
+    q[8], q[9], q[10], q[11], q[12], q[13], q[14], q[15]]), 2));
+  g.setIndex([0, 3, 1, 2, 3, 0]);
+  spriteGeoCache.set(k, g);
+  return g;
+}
+
+const detailMat = () => new THREE.MeshBasicMaterial({
+  map: unitTex, transparent: true, side: THREE.DoubleSide, depthWrite: false });
+
+let unitTex = null;
+async function openDetail(entry) {
+  current = entry;
+  mode = 'detail';
+  buildList();
+  gallery.visible = false;
+  controls.enabled = false;
+  stage.visible = true;
+  stage.clear();
+  document.getElementById('hud').textContent = '详情：←/→ 切换动作 · 空格 播放/暂停 · Esc 返回';
+  document.getElementById('detailbar').style.display = 'flex';
+  document.getElementById('nomsg').style.display = 'none';
+  document.getElementById('dname').textContent = (entry.zh || entry.en) + (entry.cat === 'Boss' ? ' ⚜' : '');
+  document.getElementById('dsrc').textContent = entry.src;
+
+  spriteGeoCache = new Map();
+  try {
+    unit = await (await fetch(entry.data)).json();
+    // pick first clip with a valid frame
+    clip = unit.clips.find(c => c.f.some(f => f[0] >= 0)) || unit.clips[0];
+    if (!clip || !unit.colls.length) {
+      document.getElementById('nomsg').style.display = 'block';
+      document.getElementById('nomsg').textContent = '该单位没有 tk2D 精灵数据（如 Mantis Lords 为占位资产）';
+      document.getElementById('clipsel').innerHTML = '<option>—</option>';
+      return;
+    }
+    document.getElementById('nomsg').style.display = 'none';
+    const texUrl = p => p.startsWith('..') ? p : '../' + p;
+    unitTex = await new Promise((res, rej) => texLoader.load(
+      texUrl(unit.tex[0]), res, undefined, rej));
+    unitTex.colorSpace = THREE.SRGBColorSpace;
+    mesh = new THREE.Mesh(quadGeometry(0, 0), detailMat());
+    stage.add(mesh);
+    clipT = 0; playing = true;
+    setPlayBtn();
+    buildClipSelect();
+    fitCamera(clip);
+  } catch (e) {
+    document.getElementById('nomsg').style.display = 'block';
+    document.getElementById('nomsg').textContent = '加载失败：' + e;
+  }
+}
+
+function buildClipSelect() {
+  const sel = document.getElementById('clipsel');
+  sel.innerHTML = '';
+  unit.clips.forEach((c, i) => {
+    const o = document.createElement('option');
+    o.value = String(i);
+    o.textContent = `${c.n}（${c.f.length}帧）`;
+    if (c === clip) o.selected = true;
+    sel.appendChild(o);
+  });
+}
+
+function selectClip(c) {
+  clip = c;
+  clipT = 0;
+  playing = true;
+  setPlayBtn();
+  const sel = document.getElementById('clipsel');
+  sel.value = String(unit.clips.indexOf(c));
+  fitCamera(c);
+}
+
+document.getElementById('clipsel').onchange = ev => {
+  const c = unit.clips[parseInt(ev.target.value, 10)];
+  if (c) selectClip(c);
+};
+
+function fitCamera(c) {
+  // union bbox of all valid sprites in clip
+  let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
+  for (const [ci, si] of c.f) {
+    if (ci < 0 || si < 0) continue;
+    const q = unit.colls[ci].sp[si];
+    for (let i = 0; i < 8; i += 2) {
+      x0 = Math.min(x0, q[i]); x1 = Math.max(x1, q[i]);
+      y0 = Math.min(y0, q[i + 1]); y1 = Math.max(y1, q[i + 1]);
+    }
+  }
+  if (x0 > x1) { x0 = -4; x1 = 4; y0 = -4; y1 = 4; }
+  const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+  const span = Math.max(x1 - x0, y1 - y0, 0.1) * 1.18;
+  camOrtho.left = -span / 2; camOrtho.right = span / 2;
+  camOrtho.top = span / 2; camOrtho.bottom = -span / 2;
+  const asp = innerWidth / innerHeight;
+  if (asp > 1) { camOrtho.left *= asp; camOrtho.right *= asp; }
+  else { camOrtho.top /= asp; camOrtho.bottom /= asp; }
+  camOrtho.position.set(cx, cy, 100);
+  camOrtho.lookAt(cx, cy, 0);
+  camOrtho.updateProjectionMatrix();
+}
+
+function applyFrame(fi) {
+  const [ci, si] = clip.f[fi];
+  if (ci < 0 || si < 0) { mesh.visible = false; }
+  else { mesh.visible = true; mesh.geometry = quadGeometry(ci, si); }
+  document.getElementById('frameinfo').textContent =
+    `${clip.n} · 第 ${fi + 1}/${clip.f.length} 帧`;
+}
+
+function setPlayBtn() {
+  document.getElementById('play').textContent = playing ? '⏸ 暂停' : '▶ 播放';
+}
+
+document.getElementById('play').onclick = () => { playing = !playing; setPlayBtn(); };
+document.getElementById('prevf').onclick = () => stepFrame(-1);
+document.getElementById('nextf').onclick = () => stepFrame(1);
+document.getElementById('speed').onchange = ev => speed = parseFloat(ev.target.value);
+function stepFrame(d) {
+  playing = false; setPlayBtn();
+  const n = clip.f.length;
+  const fi = Math.floor(clipT / (1 / clip.fps)) % n;
+  clipT = ((fi + d + n) % n) * (1 / clip.fps);
+}
+
+function closeDetail() {
+  mode = 'gallery';
+  stage.visible = false;
+  gallery.visible = true;
+  controls.enabled = true;
+  document.getElementById('detailbar').style.display = 'none';
+  document.getElementById('hud').textContent = '总览：拖动旋转 · 滚轮缩放 · 点击查看动画';
+  document.getElementById('nomsg').style.display = 'none';
+  relayoutCamera();
+  buildList();
+  if (unitTex) { unitTex.dispose(); unitTex = null; }
+  spriteGeoCache.forEach(g => g.dispose());
+  spriteGeoCache = new Map();
+}
+document.getElementById('back').onclick = closeDetail;
+
+addEventListener('keydown', ev => {
+  if (mode !== 'detail') { if (ev.key === 'Escape') return; return; }
+  if (ev.code === 'Space') { ev.preventDefault(); playing = !playing; setPlayBtn(); }
+  if (ev.key === 'Escape') closeDetail();
+  if (ev.key === 'ArrowRight' || ev.key === 'ArrowLeft') {
+    const i = unit.clips.indexOf(clip);
+    const j = (i + (ev.key === 'ArrowRight' ? 1 : -1) + unit.clips.length) % unit.clips.length;
+    selectClip(unit.clips[j]);
+  }
+});
+
+/* ---------------- render loop ---------------- */
+const clock = new THREE.Clock();
+function tick() {
+  requestAnimationFrame(tick);
+  const dt = clock.getDelta();
+  if (mode === 'detail' && clip && mesh) {
+    if (playing) clipT += dt * speed;
+    const n = clip.f.length;
+    const per = 1 / (clip.fps || 12);
+    let fi = Math.floor(clipT / per);
+    if (clip.w === 1 || clip.w === 4 || clip.w === 6) {
+      fi %= n;
+    } else if (clip.w === 3 || clip.w === 7) {
+      const t2 = clipT % (2 * (n - 1) * per || per);
+      fi = Math.floor(t2 / per);
+      if (fi >= n) fi = 2 * n - 2 - fi;
+    } else {
+      fi = Math.min(fi, n - 1);
+    }
+    applyFrame(fi);
+  }
+  if (mode === 'gallery') controls.update();
+  if (mode === 'detail') renderer.render(scene, camOrtho);
+  else renderer.render(scene, camera);
+}
+tick();
+
+/* initial gallery build */
+INDEX.then ? null : null;
+function initialTiles() {
+  if (!INDEX.length) { setTimeout(initialTiles, 100); return; }
+  // sort: Boss, 小怪, NPC, 其他, then by zh
+  const order = { 'Boss': 0, '小怪': 1, 'NPC': 2, '其他': 3 };
+  INDEX.sort((a, b) => (order[a.cat] - order[b.cat]) ||
+    (a.zh || a.en).localeCompare(b.zh || b.en, 'zh'));
+  for (const e of INDEX) makeTile(e);
+  layout(); pumpLoad(); relayoutCamera();
+  const l = document.getElementById('loading');
+  setTimeout(() => l.remove(), 800);
+}
+initialTiles();
+</script>
+</body>
+</html>

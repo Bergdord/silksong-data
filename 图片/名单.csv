@@ -1,0 +1,406 @@
+﻿分类,中文名,英文名,文件,来源
+怪物,,Aspid Hatchling,Aspid Hatchling.png,Assets/Animations/Hornet Enemies/Aspid Hatchling Anim.prefab
+怪物,,Aspid Hopper,Aspid Hopper.png,Assets/Animations/Enemies/Aspid Hopper Anim.prefab
+怪物,,Coral Tendril,Coral Tendril.png,Assets/Animations/Hornet Enemies/Coral Tendril Anim.prefab
+怪物,,Cradle Challenge Pea,Cradle Challenge Pea.png,Assets/Animations/Hornet Enemies/Cradle Challenge Pea Anim.prefab
+怪物,,Gnat Fly,Gnat Fly.png,Assets/Animations/Hornet Enemies/Gnat Fly Anim.prefab
+怪物,,Hanging Dummies,Hanging Dummies.png,Assets/Animations/Hornet Enemies/Hanging Dummies Anim.prefab
+怪物,,Hollow Shade,Hollow Shade.png,Assets/Animations/Enemies/Hollow Shade.prefab
+怪物,,Lilypad Plat,Lilypad Plat.png,Assets/Animations/Hornet Enemies/Lilypad Plat Anim.prefab
+怪物,,Pilgrim Trap,Pilgrim Trap.png,Assets/Animations/Hornet Enemies/Pilgrim Trap Anim.prefab
+怪物,,Projectiles,Projectiles.png,Assets/Animations/Enemies/Projectiles.prefab
+怪物,,Raptured Citadel,Raptured Citadel.png,Assets/Animations/Hornet Enemies/Raptured Citadel Anim.prefab
+怪物,,Silk Possession,Silk Possession.png,Assets/Animations/Enemies/Silk Possession Anim.prefab
+怪物,,Tiny Moss Fly,Tiny Moss Fly.png,Assets/Animations/Hornet Enemies/Tiny Moss Fly Anim.prefab
+怪物,,Vespa Boss,Vespa Boss.png,Assets/Animations/Hornet Enemies/Vespa Boss Anim.prefab
+怪物,,Zap Nest,Zap Nest.png,Assets/Animations/Hornet Enemies/Zap Nest Anim.prefab
+怪物,三叶草舞者,Clover Dancers,三叶草舞者.png,Assets/Animations/Bosses/Clover Dancers Anim.prefab
+怪物,丝偶侍女,Clawmaiden,丝偶侍女.png,Assets/Animations/Hornet Enemies/Song Handmaiden Anim.prefab
+怪物,丝魂,Wraith,丝魂.png,Assets/Animations/Hornet Enemies/Wraith Anim.prefab
+怪物,书库之子,Vaultborn,书库之子.png,Assets/Animations/Hornet Enemies/Song Scholar Acolyte Anim.prefab
+怪物,仆从伊格尼姆,Servitor Ignim,仆从伊格尼姆.png,Assets/Animations/Hornet Enemies/Weaver Servitor Anim.prefab
+怪物,仆从博兰,Servitor Boran,仆从博兰.png,Assets/Animations/Hornet Enemies/Weaver Servitor Large Anim.prefab
+怪物,伊莫巴,Imoba,伊莫巴.png,Assets/Animations/Hornet Enemies/Spike Lazy Flyer Anim.prefab
+怪物,伏地朝圣者,Pilgrim Groveller,伏地朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim 03 Anim.prefab
+怪物,伟大的格洛,Groal the Great,伟大的格洛.png,Assets/Animations/Hornet Enemies/Swamp Shaman Anim.prefab
+怪物,假面丽花,Gahlia,假面丽花.png,Assets/Animations/Hornet Enemies/Bloom Puncher Anim.prefab
+怪物,兽蝇,Beastfly,兽蝇.png,Assets/Animations/Hornet Enemies/Bone Flyer Anim.prefab
+怪物,冰晶虫,Mnemonid,冰晶虫.png,Assets/Animations/Hornet Enemies/Crystal Drifter Anim.prefab
+怪物,刃尾蜂,Caranid,刃尾蜂.png,Assets/Animations/Hornet Enemies/Bone Circler Anim.prefab
+怪物,刺螺虫,Pokenabbin,刺螺虫.png,Assets/Animations/Hornet Enemies/Coral Conch Stabber Anim.prefab
+怪物,刺铠虫,Kilik,刺铠虫.png,Assets/Animations/Hornet Enemies/Bone Crawler Anim.prefab
+怪物,加尔皮德,Garpid,加尔皮德.png,Assets/Animations/Enemies/Centipede Trap Anim v2.prefab
+怪物,医师,Surgeon,医师.png,Assets/Animations/Hornet Enemies/Song Pilgrim 02 Anim.prefab
+怪物,卡卡利,Kakri,卡卡利.png,Assets/Animations/Hornet Enemies/Coral Flyer Anim.prefab
+怪物,卡拉卡,Karaka,卡拉卡.png,Assets/Animations/Hornet Enemies/Coral Warrior Anim.prefab
+怪物,卡拉卡格,Karak Gor,卡拉卡格.png,Assets/Animations/Hornet Enemies/Coral Brawler Anim.prefab
+怪物,卷叶虫,Leaf Roller,卷叶虫.png,Assets/Animations/Hornet Enemies/Grass Goomba Anim.prefab
+怪物,卷球幼兽,Mawling,卷球幼兽.png,Assets/Animations/Hornet Enemies/Bone Roller Anim.prefab
+怪物,原初罪者,First Sinner,原初罪者.png,Assets/Animations/Hornet Enemies/First Weaver Anim.prefab
+怪物,噬钟者,Bell Eater,噬钟者.png,Assets/Animations/Hornet Enemies/Giant Centipede Anim.prefab
+怪物,圣厂工虫,Underworker,圣厂工虫.png,Assets/Animations/Hornet Enemies/Understore Small Anim.prefab
+怪物,圣厂戳刺工,Underpoke,圣厂戳刺工.png,Assets/Animations/Hornet Enemies/Understore Poker Anim.prefab
+怪物,圣厂投掷工,Underloft,圣厂投掷工.png,Assets/Animations/Hornet Enemies/Understore Thrower Anim.prefab
+怪物,圣厂擦地工,Underscrub,圣厂擦地工.png,Assets/Animations/Hornet Enemies/Pilgrim 03 Understore Anim.prefab
+怪物,圣厂清扫工,Undersweep,圣厂清扫工.png,Assets/Animations/Hornet Enemies/Pilgrim Staff Understore Anim.prefab
+怪物,圣厂维修工,Undercrank,圣厂维修工.png,Assets/Animations/Hornet Enemies/Understore Heavy Anim.prefab
+怪物,圣咏使徒,Choristor,圣咏使徒.png,Assets/Animations/Hornet Enemies/Song Pilgrim 03 Anim.prefab
+怪物,圣咏大臣,Minister,圣咏大臣.png,Assets/Animations/Hornet Enemies/Song Administrator Anim.prefab
+怪物,圣咏尖角虫,Choir Hornhead,圣咏尖角虫.png,Assets/Animations/Hornet Enemies/Pilgrim 02 Song Anim.prefab
+怪物,圣咏扑袭者,Choir Pouncer,圣咏扑袭者.png,Assets/Animations/Hornet Enemies/Pilgrim 01 Song Anim.prefab
+怪物,圣咏指挥,Maestro,圣咏指挥.png,Assets/Animations/Hornet Enemies/Song Pilgrim Maestro Anim.prefab
+怪物,圣咏槌手,Choir Clapper,圣咏槌手.png,Assets/Animations/Hornet Enemies/Song Heavy Sentry Anim.prefab
+怪物,圣咏特使,Envoy,圣咏特使.png,Assets/Animations/Hornet Enemies/Song Pilgrim 01 Anim.prefab
+怪物,圣咏钟卫,Choir Bellbearer,圣咏钟卫.png,Assets/Animations/Hornet Enemies/Pilgrim 03 Song Anim.prefab
+怪物,圣咏长老,Choir Elder,圣咏长老.png,Assets/Animations/Hornet NPCs/Pilgrim Stomper NPC Anim.prefab
+怪物,圣咏飞虫,Choir Flyer,圣咏飞虫.png,Assets/Animations/Hornet Enemies/Pilgrim 04 Song Anim.prefab
+怪物,埃斯卡里昂,Escalion,埃斯卡里昂.png,Assets/Animations/Hornet Enemies/Grasshopper Fly Anim.prefab
+怪物,壮硕朝圣者,Pilgrim Hulk,壮硕朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim 02 Anim.prefab
+怪物,壳木蚋虫,Shellwood Gnat,壳木蚋虫.png,Assets/Animations/Hornet Enemies/Shellwood Goomba Anim.prefab
+怪物,壳王 卡汗,Crust King Khann,壳王 卡汗.png,Assets/Animations/Hornet Enemies/Coral King Anim.prefab
+怪物,大型苔藓蠕虫,Massive Mossgrub,大型苔藓蠕虫.png,Assets/Animations/Hornet Enemies/MossBone Crawler Fat Anim.prefab
+怪物,大黄蜂,Hornet Boss,大黄蜂.png,Assets/Animations/Bosses/Hornet Boss Anim.prefab
+怪物,失心蕾丝,Lost Lace,失心蕾丝.png,Assets/Animations/Hornet Enemies/Lost Lace Anim.prefab
+怪物,失格大厨 卢戈利,Disgraced Chef Lugoli,失格大厨 卢戈利.png,Assets/Animations/Hornet Enemies/Roachkeeper Chef Anim.prefab
+怪物,失缚怨魂,The Unravelled,失缚怨魂.png,Assets/Animations/Hornet Enemies/Conductor Anim.prefab
+怪物,娥叶虫,Mothleaf Lagnia,娥叶虫.png,Assets/Animations/Hornet Enemies/Swamp Drifter Anim.prefab
+怪物,小悬峭兽,Cragglite,小悬峭兽.png,Assets/Animations/Hornet Enemies/Small Crab Anim.prefab
+怪物,尖角碎裂者,Splinterhorn,尖角碎裂者.png,Assets/Animations/Hornet Enemies/Stick Insect Charger Anim.prefab
+怪物,尤玛,Yuma,尤玛.png,Assets/Animations/Hornet Enemies/Coral Swimmers Anim.prefab
+怪物,尤玛玛,Yumama,尤玛玛.png,Assets/Animations/Hornet Enemies/Coral Big Jellyfish Anim.prefab
+怪物,尼莱斯,Flower Boss,尼莱斯.png,Assets/Animations/Hornet Enemies/Flower Boss Anim.prefab
+怪物,崇高圣母 灵丝,Grand Mother Silk,崇高圣母 灵丝.png,Assets/Animations/Hornet Enemies/Silk Boss Anim.prefab
+怪物,崇高圣母 灵丝,Grand Mother Silk,崇高圣母 灵丝（Grand Mother Silk）.png,Assets/Animations/Hornet Enemies/Silk Boss Anim.prefab
+怪物,巨型冰晶虫,Mnemonord,巨型冰晶虫.png,Assets/Animations/Hornet Enemies/Crystal Drifter Giant Anim.prefab
+怪物,巨型帷螨,Giant Drapemite,巨型帷螨.png,Assets/Animations/Hornet Enemies/Understore Mite Giant Anim.prefab
+怪物,巨型螺蝇,Great Conchfly,巨型螺蝇.png,Assets/Animations/Hornet Enemies/Coral Conch Driller Giant Anim.prefab
+怪物,巨蚤,Huge Flea,巨蚤.png,Assets/Animations/Hornet Enemies/Giant Flea Anim.prefab
+怪物,巴纳克,Barnak,巴纳克.png,Assets/Animations/Hornet Enemies/Swamp Barnacle Anim.prefab
+怪物,帷虫,Drapefly,帷虫.png,Assets/Animations/Hornet Enemies/Citadel Bat Anim.prefab
+怪物,帷虫之主,Drapelord,帷虫之主.png,Assets/Animations/Hornet Enemies/Citadel Bat Large Anim.prefab
+怪物,帷螨,Drapemite,帷螨.png,Assets/Animations/Hornet Enemies/Mite Heavy Anim.prefab
+怪物,年迈朝圣者,Elder Pilgrim,年迈朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim 05 Anim.prefab
+怪物,幻形花虻,Phacia,幻形花虻.png,Assets/Animations/Hornet Enemies/Flower Drifter Anim.prefab
+怪物,幽影,Phantom,幽影.png,Assets/Animations/Hornet Enemies/Phantom Anim.prefab
+怪物,幽暗巨兽,Gargant Gloom,幽暗巨兽.png,Assets/Animations/Hornet Enemies/Gloom Beast Anim.prefab
+怪物,引路朝圣者,Pilgrim Guide,引路朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim StaffWielder Anim.prefab
+怪物,弱小悔罪者,Puny Penitent,弱小悔罪者.png,Assets/Animations/Hornet Enemies/Slab Prisoner Fly Anim.prefab
+怪物,忆廊使徒,Memoria,忆廊使徒.png,Assets/Animations/Hornet Enemies/Arborium Keeper Anim.prefab
+怪物,念珠朝圣者,Covetous Pilgrim,念珠朝圣者.png,Assets/Animations/Hornet Enemies/Rosary Pilgrim Anim.prefab
+怪物,悔罪者,Penitent,悔罪者.png,Assets/Animations/Hornet NPCs/Slab Prisoner Anim.prefab
+怪物,悬峭兽,Craggler,悬峭兽.png,Assets/Animations/Hornet Enemies/Roof Crab Anim.prefab
+怪物,惊叫虫,Brushflit,惊叫虫.png,Assets/Animations/Hornet Enemies/Fields Flock Flyer Short Anim.prefab
+怪物,惊叫虫,Brushflit,惊叫虫（Brushflit）.png,Assets/Animations/Hornet Enemies/Fields Flock Flyer Short Anim.prefab
+怪物,戈鲁姆,Grom,戈鲁姆.png,Assets/Animations/Hornet Enemies/Bone Worm Anim.prefab
+怪物,戈鲁姆幼虫,Gromling,戈鲁姆幼虫.png,Assets/Animations/Hornet Enemies/Crypt Worm Anim.prefab
+怪物,成年熔岩蛞蝓,Lavalarga,成年熔岩蛞蝓.png,Assets/Animations/Hornet Enemies/Tar Slug Huge Anim.prefab
+怪物,扑袭朝圣者,Pilgrim Pouncer,扑袭朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim 01 Anim.prefab
+怪物,执灯者,Lampbearer,执灯者.png,Assets/Animations/Hornet Enemies/Lightbearer Anim.prefab
+怪物,拟草虫,Fertid,拟草虫.png,Assets/Animations/Hornet Enemies/Fields Goomba Anim.prefab
+怪物,拟草蛾,Flapping Fertid,拟草蛾.png,Assets/Animations/Hornet Enemies/Fields Flyer Anim.prefab
+怪物,掷面虫,Driznit,掷面虫.png,Assets/Animations/Hornet Enemies/Coral Conch Shooter Anim.prefab
+怪物,攀山朝圣者,Pilgrim Hiker,攀山朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim Hiker Anim.prefab
+怪物,斯卡尔守卫,Skarrgard,斯卡尔守卫.png,Assets/Animations/Hornet Enemies/Bone Hunter Throw Anim.prefab
+怪物,斯卡尔工蚁,Skarrlid,斯卡尔工蚁.png,Assets/Animations/Hornet Enemies/Bone Hunter Tiny Anim.prefab
+怪物,斯卡尔斥候,Skarr Scout,斯卡尔斥候.png,Assets/Animations/Hornet Enemies/Bone Hunter Child Anim.prefab
+怪物,斯卡尔歌后 卡梅莉塔,Skarrsinger Karmelita,斯卡尔歌后 卡梅莉塔.png,Assets/Animations/Hornet Enemies/Hunter Queen Anim.prefab
+怪物,斯卡尔追猎者,Skarr Stalker,斯卡尔追猎者.png,Assets/Animations/Hornet Enemies/Bone Hunter Anim.prefab
+怪物,斯卡尔长矛手,Spear Skarr,斯卡尔长矛手.png,Assets/Animations/Hornet Enemies/Bone Hunter Fly Anim.prefab
+怪物,斯卡尔飞蚁,Skarrwing,斯卡尔飞蚁.png,Assets/Animations/Hornet Enemies/Bone Hunter Buzzer Anim.prefab
+怪物,斯提金捕手,Stilkin Trapper,斯提金捕手.png,Assets/Animations/Hornet Enemies/Swamp Muckman Tall Anim.prefab
+怪物,斯提金猎手,Stilkin,斯提金猎手.png,Assets/Animations/Hornet Enemies/Swamp Muckman Anim.prefab
+怪物,新生蝇,Freshfly,新生蝇.png,Assets/Animations/Hornet Enemies/Slab Fly Small Fresh Anim.prefab
+怪物,旋角凯虫,Spinebeak Kai,旋角凯虫.png,Assets/Animations/Hornet Enemies/Poke Swimmer Anim.prefab
+怪物,暗螨,Mite,暗螨.png,Assets/Animations/Hornet Enemies/Mite Anim.prefab
+怪物,最终之爪,Last Claw,最终之爪.png,Assets/Animations/Hornet Enemies/Bone Hunter Chief Anim.prefab
+怪物,有翼朝圣钟卫,Winged Pilgrim Bellbearer,有翼朝圣钟卫.png,Assets/Animations/Enemies/Pilgrim Bellthrower Fly Anim.prefab
+怪物,有翼绒甲虫,Winged Furm,有翼绒甲虫.png,Assets/Animations/Hornet Enemies/Bell Fly Anim.prefab
+怪物,朝圣钟卫,Pilgrim Bellbearer,朝圣钟卫.png,Assets/Animations/Hornet Enemies/Pilgrim BellThrower Anim.prefab
+怪物,木蜂,Wood Wasp,木蜂.png,Assets/Animations/Hornet Enemies/Shellwood Wasp Anim.prefab
+怪物,机枢击钹者,Cogwork Clapper,机枢击钹者.png,Assets/Animations/Hornet Enemies/Song Automaton Ball Anim.prefab
+怪物,机枢咏者,Cogwork Choirbug,机枢咏者.png,Assets/Animations/Hornet Enemies/Song Automaton 01 Anim.prefab
+怪物,机枢守卫,Cogwork Defender,机枢守卫.png,Assets/Animations/Hornet Enemies/Song Automaton Shield Anim.prefab
+怪物,机枢巡游者,Cogwork Crawler,机枢巡游者.png,Assets/Animations/Hornet Enemies/Song Automaton Goomba Anim.prefab
+怪物,机枢工蜂,Cogworker,机枢工蜂.png,Assets/Animations/Hornet Enemies/Song Automaton Fly Anim.prefab
+怪物,机枢工蜂,Cogworker,机枢工蜂（Cogworker）.png,Assets/Animations/Hornet Enemies/Song Automaton Fly Anim.prefab
+怪物,机枢棘球,Cogwork Spine,机枢棘球.png,Assets/Animations/Hornet Enemies/Song Automaton Fly Spike Anim.prefab
+怪物,机枢清道夫,Cogwork Cleanser,机枢清道夫.png,Assets/Animations/Hornet Enemies/Song Automaton 02 Anim.prefab
+怪物,机枢飞工,Cogwork Underfly,机枢飞工.png,Assets/Animations/Hornet Enemies/Understore Automaton Anim.prefab
+怪物,次席戍卫,Second Sentinel,次席戍卫.png,Assets/Animations/Hornet Enemies/Song Knight Anim.prefab
+怪物,残丝耙工,Thread Raker,残丝耙工.png,Assets/Animations/Hornet Enemies/Farmer Centipede Anim.prefab
+怪物,残丝躯壳,Dreg Husk,残丝躯壳.png,Assets/Animations/Hornet Enemies/Song Threaded Husk Anim.prefab
+怪物,残丝轮骸,Dregwheel,残丝轮骸.png,Assets/Animations/Hornet Enemies/Song Threaded Husk Spin Anim.prefab
+怪物,残暴的兽蝇,Savage Beastfly,残暴的兽蝇.png,Assets/Animations/Hornet Enemies/Bone Flyer Giant Anim.prefab
+怪物,残翼朝圣者,Winged Pilgrim,残翼朝圣者.png,Assets/Animations/Hornet Enemies/Grove Pilgrim Fly Anim.prefab
+怪物,残翼朝圣者,Winged Pilgrim,残翼朝圣者（Winged Pilgrim）.png,Assets/Animations/Hornet Enemies/Grove Pilgrim Fly Anim.prefab
+怪物,殡葬师,Mortician,殡葬师.png,Assets/Animations/Hornet Enemies/Song Creeper Anim.prefab
+怪物,沙行虫,Skrill,沙行虫.png,Assets/Animations/Hornet Enemies/Surface Scuttler Anim.prefab
+怪物,沼栖飞蚋,Swamp Squit,沼栖飞蚋.png,Assets/Animations/Hornet Enemies/Swamp Mosquito Anim.prefab
+怪物,沼栖飞蚋,Swamp Squit,沼栖飞蚋（Swamp Squit）.png,Assets/Animations/Hornet Enemies/Swamp Mosquito Anim.prefab
+怪物,沼泽螨,Miremite,沼泽螨.png,Assets/Animations/Hornet Enemies/Swamp Goomba Anim v2.prefab
+怪物,沼蛆,Slubberlug,沼蛆.png,Assets/Animations/Hornet Enemies/Dustroach Pollywog Anim.prefab
+怪物,浮肿蟑螂,Bloatroach,浮肿蟑螂.png,Assets/Animations/Hornet Enemies/Bloat Roach Anim.prefab
+怪物,淤秽蟑螂,Muckroach,淤秽蟑螂.png,Assets/Animations/Hornet Enemies/Dustroach Anim.prefab
+怪物,深潜者,Deep Diver,深潜者.png,Assets/Animations/Hornet Enemies/Dock Charger Anim.prefab
+怪物,渔夫,Pondcatcher,渔夫.png,Assets/Animations/Hornet Enemies/Pilgrim Fisher Anim.prefab
+怪物,渔夫,Pondcatcher,渔夫（Pondcatcher）.png,Assets/Animations/Hornet Enemies/Pilgrim Fisher Anim.prefab
+怪物,滑叶虫,Leaf Glider,滑叶虫.png,Assets/Animations/Hornet Enemies/Lilypad Fly Anim.prefab
+怪物,滑水者,Pond Skipper,滑水者.png,Assets/Animations/Hornet Enemies/Pond Skater Anim.prefab
+怪物,潘德拉,Pendra,潘德拉.png,Assets/Animations/Hornet Enemies/Hornet Dragonfly Anim.prefab
+怪物,潘德拉戈,Pendragor,潘德拉戈.png,Assets/Animations/Hornet Enemies/Dragonfly Large Anim.prefab
+怪物,火灵,Wisp,火灵.png,Assets/Animations/Enemies/Wisp Bounce Pod Anim.prefab
+怪物,火灵,Wisp,火灵（Wisp）.png,Assets/Animations/Enemies/Wisp Bounce Pod Anim.prefab
+怪物,灵丝筛工,Dreg Catcher,灵丝筛工.png,Assets/Animations/Hornet Enemies/Farmer Catcher Anim.prefab
+怪物,炼岩工,Smelt Shoveller,炼岩工.png,Assets/Animations/Hornet Enemies/Dock Worker Anim.prefab
+怪物,烟岩筛工,Smokerock Sifter,烟岩筛工.png,Assets/Animations/Hornet Enemies/Shield Dockworker Anim.prefab
+怪物,焚身信徒,Burning Bug,焚身信徒.png,Assets/Animations/Hornet Enemies/Farmer Wisp Anim.prefab
+怪物,焦油螨,Tarmite,焦油螨.png,Assets/Animations/Hornet Enemies/Bone Spitter Anim.prefab
+怪物,熔岩蛞蝓,Lavalug,熔岩蛞蝓.png,Assets/Animations/Hornet Enemies/Tar Slug Anim.prefab
+怪物,燧焰飞工,Flintflame Flyer,燧焰飞工.png,Assets/Animations/Hornet Enemies/Dock Bomber Anim.prefab
+怪物,燧甲虫,Flintbeetle,燧甲虫.png,Assets/Animations/Hornet Enemies/Rock Roller Anim.prefab
+怪物,燧石飞工,Flintstone Flyer,燧石飞工.png,Assets/Animations/Hornet Enemies/Dock Flyer Anim.prefab
+怪物,爆粉葵,Pollenica,爆粉葵.png,Assets/Animations/Hornet Enemies/Bloom Shooter Anim.prefab
+怪物,特罗比奥,Trobbio,特罗比奥.png,Assets/Animations/Hornet Enemies/Trobbio Anim.prefab
+怪物,特罗比奥,Trobbio,特罗比奥（Trobbio）.png,Assets/Animations/Hornet Enemies/Trobbio Anim.prefab
+怪物,犀角掘地兽,Rhinogrund,犀角掘地兽.png,Assets/Animations/Hornet Enemies/Rhino Anim.prefab
+怪物,狂躁刃尾蜂,Vicious Caranid,狂躁刃尾蜂.png,Assets/Animations/Hornet Enemies/Bone Circler Vicous Anim.prefab
+怪物,狱卒蝇,Wardenfly,狱卒蝇.png,Assets/Animations/Hornet Enemies/Slab Fly Large Anim.prefab
+怪物,狱卒蝇,Wardenfly,狱卒蝇（Wardenfly） 2.png,Assets/Animations/Hornet Enemies/Slab Fly Large Anim.prefab
+怪物,狱卒蝇,Wardenfly,狱卒蝇（Wardenfly）.png,Assets/Animations/Hornet Enemies/Slab Fly Large Anim.prefab
+怪物,珊瑚卡拉卡,Corrcrust Karaka,珊瑚卡拉卡.png,Assets/Animations/Hornet Enemies/Coral Bubble Brute Anim.prefab
+怪物,珊瑚壳虫,Crustcrawler,珊瑚壳虫.png,Assets/Animations/Hornet Enemies/Coral Goomba Anim.prefab
+怪物,珊瑚巨怪,Crustcrag,珊瑚巨怪.png,Assets/Animations/Hornet Enemies/Coral Goomba Large Anim.prefab
+怪物,珊瑚绒甲虫,Coral Furm,珊瑚绒甲虫.png,Assets/Animations/Hornet Enemies/Coral Spike Goomba Anim.prefab
+怪物,生质幼虫,Plasmid,生质幼虫.png,Assets/Animations/Hornet Enemies/Bone Worm BlueBlood Anim.prefab
+怪物,痂蝇,Scabfly,痂蝇.png,Assets/Animations/Hornet Enemies/Slab Fly Small Anim.prefab
+怪物,痛苦的特罗比奥,Tormented Trobbio,痛苦的特罗比奥.png,Assets/Animations/Hornet Enemies/Tormented Trobbio Anim.prefab
+怪物,监工兄弟 西格尼斯 & 格隆,Forebrothers Signis & Gron,监工兄弟 西格尼斯 & 格隆.png,Assets/Animations/Hornet Enemies/Dock Guard Anim.prefab
+怪物,监工兄弟 西格尼斯 & 格隆,Forebrothers Signis & Gron,监工兄弟 西格尼斯 & 格隆（Forebrothers Signis & Gron）.png,Assets/Animations/Hornet Enemies/Dock Guard Anim.prefab
+怪物,看守蝇,Guardfly,看守蝇.png,Assets/Animations/Hornet Enemies/Slab Fly Mid Anim.prefab
+怪物,看守蝇,Guardfly,看守蝇（Guardfly）.png,Assets/Animations/Hornet Enemies/Slab Fly Mid Anim.prefab
+怪物,矮鸦虫陪审员,Squatcraw Juror,矮鸦虫陪审员.png,Assets/Animations/Hornet Enemies/Crowman Dagger Juror Anim.prefab
+怪物,硬骨跳跃者,Hardbone Hopper,硬骨跳跃者.png,Assets/Animations/Hornet Enemies/Bone Hopper Anim.prefab
+怪物,硬骨长者,Hardbone Elder,硬骨长者.png,Assets/Animations/Hornet Enemies/Bone Hopper Giant Anim.prefab
+怪物,碎甲突袭者,Shardillard,碎甲突袭者.png,Assets/Animations/Hornet Enemies/Shell Fossil Mimic Anim.prefab
+怪物,碎裂者,Splinter,碎裂者.png,Assets/Animations/Hornet Enemies/Stick Insect Anim.prefab
+怪物,碎裂者长姊,Sister Splinter,碎裂者长姊.png,Assets/Animations/Hornet Enemies/Splinter Queen Anim.prefab
+怪物,第四圣咏团,Fourth Chorus,第四圣咏团.png,Assets/Animations/Hornet Enemies/Song Golem Anim.prefab
+怪物,簧片战士,Reed,簧片战士.png,Assets/Animations/Hornet Enemies/Song Reed Anim.prefab
+怪物,精英簧片战士,Grand Reed,精英簧片战士.png,Assets/Animations/Hornet Enemies/Song Reed Grand Anim.prefab
+怪物,纺络蛛,Pharlid,纺络蛛.png,Assets/Animations/Hornet Enemies/Blade Spider Anim.prefab
+怪物,纺络跳蛛,Pharlid Diver,纺络跳蛛.png,Assets/Animations/Hornet Enemies/Blade Spider Hang Anim.prefab
+怪物,绒棘虫,Hoker,绒棘虫.png,Assets/Animations/Hornet Enemies/Spine Floater Anim.prefab
+怪物,绒甲虫,Furm,绒甲虫.png,Assets/Animations/Hornet Enemies/Bell Goomba Anim.prefab
+怪物,绒甲虫,Furm,绒甲虫（Furm）.png,Assets/Animations/Hornet Enemies/Bell Goomba Anim.prefab
+怪物,维达尼尔,Verdanir,维达尼尔.png,Assets/Animations/Hornet Enemies/Grasshopper Slasher Anim.prefab
+怪物,翅膀傀儡,Wingmould,翅膀傀儡.png,Assets/Animations/Enemies/White Palace Fly Anim.prefab
+怪物,育母,Broodmother,育母.png,Assets/Animations/Hornet Enemies/Slab Fly Broodmother Anim.prefab
+怪物,腐殖吮吸者,Ductsucker,腐殖吮吸者.png,Assets/Animations/Hornet Enemies/Swamp Ductsucker Anim.prefab
+怪物,苍白苜鹿,Palestag,苍白苜鹿.png,Assets/Animations/Hornet Enemies/Cloverstag White Anim.prefab
+怪物,苔翼虫,Mossmir,苔翼虫.png,Assets/Animations/Hornet Enemies/MossBone Fly Anim.prefab
+怪物,苔藓之母,Moss Mother,苔藓之母.png,Assets/Animations/Bosses/Mossbone Mother Anim.prefab
+怪物,苔藓之母,Moss Mother,苔藓之母（Moss Mother）.png,Assets/Animations/Bosses/Mossbone Mother Anim.prefab
+怪物,苔藓蠕虫,Mossgrub,苔藓蠕虫.png,Assets/Animations/Hornet Enemies/MossBone Crawler Anim.prefab
+怪物,苔蚀朝圣者,Overgrown Pilgrim,苔蚀朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim Moss Spitter Anim.prefab
+怪物,苜鹿,Cloverstag,苜鹿.png,Assets/Animations/Hornet Enemies/Cloverstag Anim.prefab
+怪物,荒沼翼主,Moorwing,荒沼翼主.png,Assets/Animations/Hornet Enemies/Vampire Gnat Anim.prefab
+怪物,蒙召救主,Summoned Saviour,蒙召救主.png,Assets/Animations/Hornet Enemies/Abyss Mass Anim.prefab
+怪物,蕾丝,Lace,蕾丝.png,Assets/Animations/Hornet Enemies/Lace Anim.prefab
+怪物,虚空卷须,Void Tendrils,虚空卷须.png,Assets/Animations/Hornet Enemies/Abyss Grab Tendril Anim.prefab
+怪物,虚空卷须,Void Tendrils,虚空卷须（Void Tendrils）.png,Assets/Animations/Hornet Enemies/Abyss Grab Tendril Anim.prefab
+怪物,螨母,Mitemother,螨母.png,Assets/Animations/Hornet Enemies/Gnat Giant Anim.prefab
+怪物,螺蝇,Conchfly,螺蝇.png,Assets/Animations/Hornet Enemies/Coral Conch Driller Anim.prefab
+怪物,蟑群牧者,Roachcatcher,蟑群牧者.png,Assets/Animations/Hornet Enemies/Roachfeeder Short Anim.prefab
+怪物,蟑螂厨师,Roachserver,蟑螂厨师.png,Assets/Animations/Hornet Enemies/Roachkeeper Chef Tiny Anim.prefab
+怪物,蟑螂监管者,Roachkeeper,蟑螂监管者.png,Assets/Animations/Hornet Enemies/Roachkeeper Anim.prefab
+怪物,蟑螂饲养员,Roachfeeder,蟑螂饲养员.png,Assets/Animations/Hornet Enemies/Roachfeeder Tall Anim.prefab
+怪物,蠕行幼虫,Squirrm,蠕行幼虫.png,Assets/Animations/Hornet Enemies/Judge Child Anim.prefab
+怪物,被放逐的格尔,Gurr the Outcast,被放逐的格尔.png,Assets/Animations/Hornet Enemies/Bone Hunter Trapper Anim.prefab
+怪物,被放逐的格尔,Gurr the Outcast,被放逐的格尔（Gurr the Outcast）.png,Assets/Animations/Hornet Enemies/Bone Hunter Trapper Anim.prefab
+怪物,裁丝疯匠,Silk Snipper,裁丝疯匠.png,Assets/Animations/Hornet Enemies/Farmer Scissors Anim.prefab
+怪物,裁决者,Judge,裁决者.png,Assets/Animations/Hornet Enemies/Coral Judge Anim.prefab
+怪物,裂皮碎裂者,Splinterbark,裂皮碎裂者.png,Assets/Animations/Hornet Enemies/Stick Insect Flyer Anim.prefab
+怪物,角枪朝圣者,Pilgrim Hornfly,角枪朝圣者.png,Assets/Animations/Hornet Enemies/Pilgrim 04 Anim.prefab
+怪物,诵经使,Scrollreader,诵经使.png,Assets/Animations/Hornet Enemies/Scrollkeeper Anim.prefab
+怪物,赛斯,Shrine Guardian Seth,赛斯.png,Assets/Animations/Hornet Enemies/Seth Anim.prefab
+怪物,边陲守望者,Watcher at the Edge,边陲守望者.png,Assets/Animations/Hornet Enemies/Coral Warrior Grey Anim.prefab
+怪物,重甲掷面虫,Driznarga,重甲掷面虫.png,Assets/Animations/Hornet Enemies/Coral Conch Shooter Heavy Anim.prefab
+怪物,金达尼尔,Kindanir,金达尼尔.png,Assets/Animations/Hornet Enemies/Grasshopper Child Anim.prefab
+怪物,钟道兽,Bell Beast,钟道兽.png,Assets/Animations/Hornet Enemies/Bone Beast Anim.prefab
+怪物,钢棘凯虫,Steelspine Kai,钢棘凯虫.png,Assets/Animations/Hornet Enemies/Spike Swimmer Anim.prefab
+怪物,阴影冲锋者,Shadow Charger,阴影冲锋者.png,Assets/Animations/Hornet Enemies/Abyss Crawler Large Anim.prefab
+怪物,阴影爬虫,Shadow Creeper,阴影爬虫.png,Assets/Animations/Enemies/Abyss Crawler Anim.prefab
+怪物,阿克尼,Aknid,阿克尼.png,Assets/Animations/Hornet Enemies/Aspid Collector Anim.prefab
+怪物,阿利塔,Alita,阿利塔.png,Assets/Animations/Hornet Enemies/Coral Hunter Anim.prefab
+怪物,雅戈,Yago,雅戈.png,Assets/Animations/Hornet Enemies/Coral Flyer Throw Anim.prefab
+怪物,颅潜虫,Skull Scuttler,颅潜虫.png,Assets/Animations/Hornet Enemies/Bone Goomba Anim.prefab
+怪物,颅翼虫,Skullwing,颅翼虫.png,Assets/Animations/Hornet Enemies/Bone Goomba Bounce Fly Anim.prefab
+怪物,颅蛮虫,Skull Brute,颅蛮虫.png,Assets/Animations/Hornet Enemies/Bone Goomba Large Anim.prefab
+怪物,颅骨暴君,Skull Tyrant,颅骨暴君.png,Assets/Animations/Hornet Enemies/Skull King Anim.prefab
+怪物,髓渊兽,Marrowmaw,髓渊兽.png,Assets/Animations/Hornet Enemies/Bone Thumper Anim.prefab
+怪物,高鸦虫,Tallcraw,高鸦虫.png,Assets/Animations/Hornet Enemies/Crowman Anim.prefab
+怪物,高鸦虫陪审员,Tallcraw Juror,高鸦虫陪审员.png,Assets/Animations/Hornet Enemies/Crowman Juror Anim.prefab
+怪物,鸦虫,Craw,鸦虫.png,Assets/Animations/Hornet Enemies/Crow Anim.prefab
+怪物,鸦虫教父,Crawfather,鸦虫教父.png,Assets/Animations/Hornet Enemies/Crawfather Anim.prefab
+怪物,鸦虫陪审员,Craw Juror,鸦虫陪审员.png,Assets/Animations/Hornet Enemies/Crowman Juror Tiny Anim.prefab
+怪物,黑寡妇,Widow,黑寡妇.png,Assets/Animations/Hornet Enemies/Spinner Anim.prefab
+NPC,,Ant Merchant,Ant Merchant.png,Assets/Animations/Hornet NPCs/Ant Merchant Anim.prefab
+NPC,,Architect,Architect.png,Assets/Animations/Hornet NPCs/Architect Anim.prefab
+NPC,,Bagpipers,Bagpipers.png,Assets/Animations/Hornet NPCs/Bagpipers Anim.prefab
+NPC,,Ballow Diving Bell,Ballow Diving Bell.png,Assets/Animations/Hornet NPCs/Ballow Diving Bell Anim.prefab
+NPC,,Bell Beast Child,Bell Beast Child.png,Assets/Animations/Hornet NPCs/Bell Beast Child Anim.prefab
+NPC,,Bell Hermit,Bell Hermit.png,Assets/Animations/Hornet NPCs/Bell Hermit Anim.prefab
+NPC,,Belltown Greeter Act3,Belltown Greeter Act3.png,Assets/Animations/Hornet NPCs/Belltown Greeter Act3 Anim.prefab
+NPC,,Belltown Greeter,Belltown Greeter.png,Assets/Animations/Hornet NPCs/Belltown Greeter Anim.prefab
+NPC,,Belltown Shop,Belltown Shop.png,Assets/Animations/Hornet NPCs/Belltown Shop Anim.prefab
+NPC,,Bellway Pilgrim,Bellway Pilgrim.png,Assets/Animations/Hornet NPCs/Bonetown/Bellway Pilgrim Anim.prefab
+NPC,,Blue Scientist Sit,Blue Scientist Sit.png,Assets/Animations/Hornet NPCs/Blue Scientist Sit Anim.prefab
+NPC,,Blue Scientist,Blue Scientist.png,Assets/Animations/Hornet NPCs/Blue Scientist Anim.prefab
+NPC,,Bonechurch Shopkeep,Bonechurch Shopkeep.png,Assets/Animations/Hornet NPCs/Bonetown/Bonechurch Shopkeep Anim.prefab
+NPC,,Bonetown BG Pilgrims,Bonetown BG Pilgrims.png,Assets/Animations/Hornet NPCs/Bonetown/Bonetown BG Pilgrims Anim.prefab
+NPC,,Bonetown Resident,Bonetown Resident.png,Assets/Animations/Hornet NPCs/Bonetown/Bonetown Resident Anim.prefab
+NPC,,Caravan Lech,Caravan Lech.png,Assets/Animations/Hornet NPCs/Caravan Lech Anim.prefab
+NPC,,Caravan Steed,Caravan Steed.png,Assets/Animations/Hornet NPCs/Caravan Steed Anim.prefab
+NPC,,Caravan Troupe Flea,Caravan Troupe Flea.png,Assets/Animations/Hornet NPCs/Caravan Troupe Flea Anim.prefab
+NPC,,Caravan Troupe Hunter,Caravan Troupe Hunter.png,Assets/Animations/Hornet NPCs/Caravan Troupe Hunter Anim.prefab
+NPC,,Caravan Troupe Leader,Caravan Troupe Leader.png,Assets/Animations/Hornet NPCs/Caravan Troupe Leader Anim.prefab
+NPC,,Caravan Troupe Member,Caravan Troupe Member.png,Assets/Animations/Hornet NPCs/Caravan Troupe Member Anim.prefab
+NPC,,Churchkeeper,Churchkeeper.png,Assets/Animations/Hornet NPCs/Bonetown/Churchkeeper Anim.prefab
+NPC,,City Merchant,City Merchant.png,Assets/Animations/Hornet NPCs/City Merchant Anim.prefab
+NPC,,Courier Short,Courier Short.png,Assets/Animations/Hornet NPCs/Courier Short Anim.prefab
+NPC,,Courier Tall,Courier Tall.png,Assets/Animations/Hornet NPCs/Courier Tall Anim.prefab
+NPC,,Couriers Packless,Couriers Packless.png,Assets/Animations/Hornet NPCs/Couriers Packless Anim.prefab
+NPC,,Dice Game,Dice Game.png,Assets/Animations/Hornet NPCs/Dice Game Anim.prefab
+NPC,,Doctor Fly,Doctor Fly.png,Assets/Animations/Hornet NPCs/Doctor Fly Anim.prefab
+NPC,,Dust Traders,Dust Traders.png,Assets/Animations/Hornet NPCs/Dust Traders Anim.prefab
+NPC,,Enclave Caretaker,Enclave Caretaker.png,Assets/Animations/Hornet NPCs/Enclave/Enclave Caretaker Anim.prefab
+NPC,,Enclave Pilgrim Horned,Enclave Pilgrim Horned.png,Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrim Horned Anim.prefab
+NPC,,Enclave Pilgrim Small,Enclave Pilgrim Small.png,Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrim Small Anim.prefab
+NPC,,Enclave Pilgrims Simple,Enclave Pilgrims Simple.png,Assets/Animations/Hornet NPCs/Enclave/Enclave Pilgrims Simple Anim.prefab
+NPC,,Fixer Pilgrim,Fixer Pilgrim.png,Assets/Animations/Hornet NPCs/Bonetown/Fixer Pilgrim Anim.prefab
+NPC,,Flea Games,Flea Games.png,Assets/Animations/Hornet NPCs/Flea Games Anim.prefab
+NPC,,Forge Daughter,Forge Daughter.png,Assets/Animations/Hornet NPCs/Forge Daughter Anim.prefab
+NPC,,Generic Pilgrims,Generic Pilgrims.png,Assets/Animations/Hornet NPCs/Generic Pilgrims Anim.prefab
+NPC,,Gilly,Gilly.png,Assets/Animations/Hornet NPCs/Gilly Anim.prefab
+NPC,,Great Gourmand,Great Gourmand.png,Assets/Animations/Hornet NPCs/Great Gourmand Anim.prefab
+NPC,,Green Prince Kneel,Green Prince Kneel.png,Assets/Animations/Hornet NPCs/Green Prince Kneel Anim.prefab
+NPC,,Green Prince Stand,Green Prince Stand.png,Assets/Animations/Hornet NPCs/Green Prince Stand Anim.prefab
+NPC,,Green Prnce Sit,Green Prnce Sit.png,Assets/Animations/Hornet NPCs/Green Prnce Sit Anim.prefab
+NPC,,Grub Farmer Mimic,Grub Farmer Mimic.png,Assets/Animations/Hornet NPCs/Grub Farmer Mimic Anim.prefab
+NPC,,Grub Farmer,Grub Farmer.png,Assets/Animations/Hornet NPCs/Grub Farmer Anim.prefab
+NPC,,HH Bartender,HH Bartender.png,Assets/Animations/Hornet NPCs/HH Bartender Anim.prefab
+NPC,,HH Patron Left,HH Patron Left.png,Assets/Animations/Hornet NPCs/HH Patron Left Anim.prefab
+NPC,,HH Patron Right,HH Patron Right.png,Assets/Animations/Hornet NPCs/HH Patron Right Anim.prefab
+NPC,,Hornet Revenge Crystal,Hornet Revenge Crystal.png,Assets/Animations/Hornet NPCs/Hornet Revenge Crystal Anim.prefab
+NPC,,Hunter Fan Inside,Hunter Fan Inside.png,Assets/Animations/Hornet NPCs/Hunter Fan Inside Anim.prefab
+NPC,,Hunter Fan Outside,Hunter Fan Outside.png,Assets/Animations/Hornet NPCs/Hunter Fan Outside Anim.prefab
+NPC,,Huntress Runt,Huntress Runt.png,Assets/Animations/Hornet NPCs/Huntress Runt Anim.prefab
+NPC,,Huntress,Huntress.png,Assets/Animations/Hornet NPCs/Huntress Anim.prefab
+NPC,,Lady Bug,Lady Bug.png,Assets/Animations/Hornet NPCs/Lady Bug Anim.prefab
+NPC,,Last Conductor NPC,Last Conductor NPC.png,Assets/Animations/Hornet NPCs/Last Conductor NPC Anim.prefab
+NPC,,Librarian,Librarian.png,Assets/Animations/Hornet NPCs/Librarian Anim.prefab
+NPC,,Mapper Sit,Mapper Sit.png,Assets/Animations/Hornet NPCs/Mapper Sit Anim.prefab
+NPC,,Mapper,Mapper.png,Assets/Animations/Hornet NPCs/Mapper Anim.prefab
+NPC,,Memory Spider,Memory Spider.png,Assets/Animations/Hornet NPCs/Memory Spider Anim.prefab
+NPC,,Memory Weaver,Memory Weaver.png,Assets/Animations/Hornet NPCs/Memory Weaver Anim.prefab
+NPC,,Moss Creep,Moss Creep.png,Assets/Animations/Hornet NPCs/Moss Creep Anim.prefab
+NPC,,Mottled Ant Child,Mottled Ant Child.png,Assets/Animations/Hornet NPCs/Mottled Ant Child Anim.prefab
+NPC,,Mr Mushroom,Mr Mushroom.png,Assets/Animations/NPC/Mr Mushroom Anim.prefab
+NPC,,Nuu Window,Nuu Window.png,Assets/Animations/NPC/Nuu Window Anim.prefab
+NPC,,Peak Mask Maker,Peak Mask Maker.png,Assets/Animations/Hornet NPCs/Peak Mask Maker Anim.prefab
+NPC,,Pilgrims Rest Shop,Pilgrims Rest Shop.png,Assets/Animations/Hornet NPCs/Pilgrims Rest Shop Anim.prefab
+NPC,,Pin Pilgrim,Pin Pilgrim.png,Assets/Animations/Hornet NPCs/Pin Pilgrim Anim.prefab
+NPC,,Pinstress Interior Ground Sit,Pinstress Interior Ground Sit.png,Assets/Animations/Hornet NPCs/Pinstress Interior Ground Sit Anim.prefab
+NPC,,Pinstress Interior NPC,Pinstress Interior NPC.png,Assets/Animations/Hornet NPCs/Pinstress Interior NPC Anim.prefab
+NPC,,Pinstress Interior Sit NPC,Pinstress Interior Sit NPC.png,Assets/Animations/Hornet NPCs/Pinstress Interior Sit NPC Anim.prefab
+NPC,,Plinney Inside,Plinney Inside.png,Assets/Animations/Hornet NPCs/Plinney Inside Anim.prefab
+NPC,,Plinney Outside,Plinney Outside.png,Assets/Animations/Hornet NPCs/Plinney Outside Anim.prefab
+NPC,,Relic Dealer,Relic Dealer.png,Assets/Animations/Hornet NPCs/Relic Dealer Anim.prefab
+NPC,,Seamstress,Seamstress.png,Assets/Animations/Hornet NPCs/Seamstress Anim.prefab
+NPC,,Sherma Caretaker,Sherma Caretaker.png,Assets/Animations/NPC/Sherma Caretaker Anim.prefab
+NPC,,Sherma,Sherma.png,Assets/Animations/Hornet NPCs/Sherma Anim.prefab
+NPC,,Snail Shamans,Snail Shamans.png,Assets/Animations/Hornet NPCs/Snail Shamans Anim.prefab
+NPC,,Sprintmaster Companion,Sprintmaster Companion.png,Assets/Animations/Hornet NPCs/Sprintmaster Companion Anim.prefab
+NPC,,Sprintmaster,Sprintmaster.png,Assets/Animations/Hornet NPCs/Sprintmaster Anim.prefab
+NPC,,Steel Sentinel,Steel Sentinel.png,Assets/Animations/Hornet NPCs/Steel Sentinel Anim.prefab
+NPC,,Steel Servant,Steel Servant.png,Assets/Animations/NPC/Steel Servant Anim.prefab
+NPC,,Tiny Brood Mother,Tiny Brood Mother.png,Assets/Animations/Hornet NPCs/Tiny Brood Mother Anim.prefab
+NPC,,Understore Large Worker,Understore Large Worker.png,Assets/Animations/Hornet NPCs/Understore Large Worker Anim.prefab
+NPC,,Updraft Flier,Updraft Flier.png,Assets/Animations/Hornet NPCs/Updraft Flier Anim.prefab
+NPC,,Wood Witch,Wood Witch.png,Assets/Animations/Hornet NPCs/Wood Witch Anim.prefab
+NPC,,Zaza Lone,Zaza Lone.png,Assets/Animations/Hornet NPCs/Zaza Lone Anim.prefab
+NPC,加蒙德,Garmond NPC,加蒙德.png,Assets/Prefabs/Hornet NPCs/Garmond NPC Anim.prefab
+NPC,圣咏长老,Choir Elder,圣咏长老.png,Assets/Animations/Hornet NPCs/Pilgrim Stomper NPC Anim.prefab
+NPC,失心加蒙德,Lost Garmond,失心加蒙德.png,Assets/Animations/Hornet NPCs/Garmond Anim.prefab
+NPC,失心加蒙德,Garmond Black Threaded,失心加蒙德（Garmond Black Threaded）.png,Assets/Animations/Hornet NPCs/Garmond Black Threaded Anim.prefab
+NPC,悔罪者,Penitent,悔罪者.png,Assets/Animations/Hornet NPCs/Slab Prisoner Anim.prefab
+NPC,沙克拉,Shakra Rest,沙克拉.png,Assets/Animations/NPC/Shakra Rest Anim.prefab
+NPC,渔夫,Pondcatcher,渔夫.png,Assets/Animations/Hornet Enemies/Pilgrim Fisher Anim.prefab
+NPC,赛斯,Shrine Guardian Seth,赛斯.png,Assets/Animations/Hornet Enemies/Seth Anim.prefab
+NPC,赛斯,Seth Stand NPC,赛斯（Seth Stand NPC）.png,Assets/Animations/Hornet NPCs/Seth Stand NPC Anim.prefab
+NPC,针姬,Pinstress,针姬.png,Assets/Animations/Hornet NPCs/Pinstress Boss Anim.prefab
+NPC,钟道兽,Bell Beast,钟道兽.png,Assets/Animations/Hornet Enemies/Bone Beast Anim.prefab
+其他,,Ability Get Thread,Ability Get Thread.png,Assets/Animations/Effects/Ability Get Thread Anim.prefab
+其他,,Abyss Bounce Pod,Abyss Bounce Pod.png,Assets/Animations/Hornet/Abyss Bounce Pod Anim.prefab
+其他,,Alarm Bell,Alarm Bell.png,Assets/Animations/Props/Alarm Bell Anim.prefab
+其他,,Ant Chest,Ant Chest.png,Assets/Animations/Props/Ant Chest Anim.prefab
+其他,,Ant Trap,Ant Trap.png,Assets/Animations/Props/Ant Trap Anim.prefab
+其他,,Area Titles,Area Titles.png,Assets/Animations/UI/Area Titles Anim.prefab
+其他,,Aspid Sac,Aspid Sac.png,Assets/Animations/Props/Aspid Sac Anim.prefab
+其他,,Battle Gate Slab,Battle Gate Slab.png,Assets/Animations/Props/Battle Gate Slab Anim.prefab
+其他,,Bell Gate,Bell Gate.png,Assets/Animations/Scenery/Bell Gate Anim.prefab
+其他,,Bell Wall,Bell Wall.png,Assets/Animations/Props/Bell Wall Anim.prefab
+其他,,Belltown House,Belltown House.png,Assets/Animations/Belltown House Anim.prefab
+其他,,Bone Chest Moss,Bone Chest Moss.png,Assets/Animations/Props/Bone Chest Moss Anim.prefab
+其他,,Bounce Bell Anim New,Bounce Bell Anim New.png,Assets/Animations/Props/Interactive/Bounce Bell Anim New.prefab
+其他,,Charm Effect,Charm Effect.png,Assets/Animations/Charm Effect Anim.prefab
+其他,,Chest,Chest.png,Assets/Animations/Props/Chest Anim.prefab
+其他,,City Shard Chest,City Shard Chest.png,Assets/Animations/Props/City Shard Chest Anim.prefab
+其他,,Coin Rocks,Coin Rocks.png,Assets/Animations/Scenery/Breakable/Coin Rocks.prefab
+其他,,Compass Icon,Compass Icon.png,Assets/Animations/UI/Compass Icon Anim.prefab
+其他,,Coral Crust Wall,Coral Crust Wall.png,Assets/Animations/Props/Coral Crust Wall Anim.prefab
+其他,,Crest Get,Crest Get.png,Assets/Animations/Cutscene/Crest Get Anim.prefab
+其他,,Crest_Shrine_Tube_Break_,Crest_Shrine_Tube_Break_.png,Assets/Animations/Scenery/Crest_Shrine_Tube_Break_Anim.prefab
+其他,,Dust Traps,Dust Traps.png,Assets/Animations/Props/Dust Traps Anim.prefab
+其他,,Geo Rocks Deep Outskirts,Geo Rocks Deep Outskirts.png,Assets/Animations/Scenery/Breakable/Geo Rocks Deep Outskirts.prefab
+其他,,Geo,Geo.png,Assets/Animations/Items/Geo.prefab
+其他,,HUD Extras,HUD Extras.png,Assets/Animations/UI/HUD Extras Anim.prefab
+其他,,HUD anim Steel Soul,HUD anim Steel Soul.png,Assets/Animations/UI/HUD anim Steel Soul.prefab
+其他,,Harpoon Ring Ant,Harpoon Ring Ant.png,Assets/Animations/Props/Harpoon Ring Ant Anim.prefab
+其他,,Harpoon Ring Citadel,Harpoon Ring Citadel.png,Assets/Animations/Props/Harpoon Ring Citadel Anim.prefab
+其他,,Harpoon Ring Pinstress,Harpoon Ring Pinstress.png,Assets/Animations/Props/Harpoon Ring Pinstress Anim.prefab
+其他,,Harpoon_Ring_Seamstress,Harpoon_Ring_Seamstress.png,Assets/Animations/Props/Harpoon_Ring_Seamstress Anim.prefab
+其他,,Health Bugs,Health Bugs.png,Assets/Animations/Items/Health/Health Bugs.prefab
+其他,,Hornet Heart Grab,Hornet Heart Grab.png,Assets/Animations/Hornet/Hornet Heart Grab Anim.prefab
+其他,,Moss Vine,Moss Vine.png,Assets/Animations/Scenery/Moss Vine Anim.prefab
+其他,,Pilgrim Chest,Pilgrim Chest.png,Assets/Animations/Props/Pilgrim Chest Anim.prefab
+其他,,Propellor,Propellor.png,Assets/Animations/Props/Propellor Anim.prefab
+其他,,Ruins Lift,Ruins Lift.png,Assets/Animations/Props/Ruins Lift Anim.prefab
+其他,,Shellwood Bounce Bloom,Shellwood Bounce Bloom.png,Assets/Animations/Hornet/Shellwood Bounce Bloom Anim.prefab
+其他,,Shellwood Vine,Shellwood Vine.png,Assets/Animations/Props/Shellwood Vine Anim.prefab
+其他,,Silk Heart,Silk Heart.png,Assets/Animations/Items/Silk Heart Anim.prefab
+其他,,Slab Cloak Scene,Slab Cloak Scene.png,Assets/Animations/Slab Cloak Scene Anim.prefab
+其他,,Song Lever,Song Lever.png,Assets/Animations/Props/Song Lever Anim.prefab
+其他,,Sprintmaster Bounce Pod,Sprintmaster Bounce Pod.png,Assets/Animations/Hornet/Sprintmaster Bounce Pod Anim.prefab
+其他,,Strikes,Strikes.png,Assets/Animations/Effects/Strikes.prefab
+其他,,Strum String,Strum String.png,Assets/Animations/Strum String Anim.prefab
+其他,,Swamp Bounce Pod,Swamp Bounce Pod.png,Assets/Animations/Props/Swamp Bounce Pod Anim.prefab
+其他,,Swamp Trap,Swamp Trap.png,Assets/Animations/Swamp Trap Anim.prefab
+其他,,Thick Silk Vine,Thick Silk Vine.png,Assets/Sprites/Scenery/Hornet_Core/Interactive/Thick_Silk_Vines/Thick Silk Vine Anim.prefab
+其他,,Tiny Dragonfly,Tiny Dragonfly.png,Assets/Animations/Scenery/Tiny Dragonfly Anim.prefab
+其他,,UI Journal,UI Journal.png,Assets/Animations/UI/UI Journal Anim.prefab
+其他,,UI_Inventory_animations,UI_Inventory_animations.png,Assets/Animations/UI/UI_Inventory_animations.prefab
+其他,,WaterDrip,WaterDrip.png,Assets/Animations/Scenery/Effects/WaterDrip.prefab
+其他,,Water_effects,Water_effects.png,Assets/Animations/Scenery/Effects/Water_effects.prefab
+其他,,Weaver WebShot Scene,Weaver WebShot Scene.png,Assets/Animations/Weaver WebShot Scene Anim.prefab
+其他,,Witch Cluster Vine,Witch Cluster Vine.png,Assets/Animations/Props/Witch Cluster Vine Anim.prefab
+其他,兽蝇,Beastfly,兽蝇.png,Assets/Animations/Hornet Enemies/Bone Flyer Anim.prefab
+其他,大黄蜂,Hornet Boss,大黄蜂.png,Assets/Animations/Bosses/Hornet Boss Anim.prefab
+其他,崇高圣母 灵丝,Grand Mother Silk,崇高圣母 灵丝.png,Assets/Animations/Hornet Enemies/Silk Boss Anim.prefab
+其他,暗螨,Mite,暗螨.png,Assets/Animations/Hornet Enemies/Mite Anim.prefab
+其他,末代裁决者,Last Judge,末代裁决者.png,Assets/Animations/Last Judge Anim.prefab
+其他,机枢舞者,Cogwork Dancers,机枢舞者.png,Assets/Animations/Clockwork Dancers Anim.prefab
+其他,生质异化的赞戈,Plasmified Zango,生质异化的赞戈.png,Assets/Animations/Blue Assistant Anim.prefab
+其他,生质蠕虫,Plasmidas,生质蠕虫.png,Assets/Animations/Bone Worm BlueTurret Anim.prefab
+其他,矮鸦虫,Squatcraw,矮鸦虫.png,Assets/Animations/Crowman Dagger Anim.prefab
+其他,钟道兽,Bell Beast,钟道兽.png,Assets/Animations/Hornet Enemies/Bone Beast Anim.prefab
